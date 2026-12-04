@@ -1,0 +1,159 @@
+# CV rules, error fixes, preparation & LinkedIn adaptation
+
+Canonical playbooks for the 5 frequent CV errors, AI-tool formulas, seniority signals, industry context, structural and profile rules, pre-application preparation, and LinkedIn adaptation.
+
+---
+
+## 1. The 6-step CV review checklist
+
+The canonical 6-step checklist (*"Revise su CV en 6 pasos"*) lives in [SKILL.md](../SKILL.md#the-6-step-cv-review-checklist); use the Pass / Needs Work / Missing scoring table in [review-rubric.md](review-rubric.md#1-scoring-rubric-6-step-checklist) when auditing a CV.
+
+---
+
+## 2. The 5 frequent errors — detection & fix playbook
+
+From **43 real CVs (37 senior)** in the Telescoped audit (**2023–2026**). Plus the AI visibility gap: only **3 of 43 CVs** mention AI coding tools (see Section 3).
+
+### Error 1: Describes tasks, not achievements (74% of CVs)
+- **Spanish label:** *"Describe tareas, no logros"*
+- **How to detect:**
+  - Bullets start with passive/duty phrases: *"Responsible for..."*, *"In charge of..."*, *"Worked on..."*, *"Duties included..."*, *"Participated in daily Scrum meetings..."*
+  - No numbers, percentages, scale, or before/after deltas anywhere in the bullet (only **33%** of audited CVs have even one number).
+- **Why it hurts:** Hiring managers already assume you worked on the company's app; duty lists don't answer *"What did you improve? Why should I pick you?"* Numbers break up a wall of text visually—seeing *"15%"* makes a reader stop and want to learn more.
+- **How to fix:** Rewrite every bullet as **what you did + measurable result** (*qué hizo + resultado medible*).
+  - Example: *"Responsable de desarrollar y mantener las aplicaciones web de la empresa."* rewritten to *"Construí el proceso de pago que usan más de 200 tiendas (React, Node, AWS) y reduje 35% el tiempo de carga."*
+  - Example: *"Built a process that increased PR efficiency/speed by 15%."*
+
+### Error 2: No verifiable evidence (70% of CVs)
+- **Spanish label:** *"Sin GitHub, portafolio ni otra evidencia"*
+- **How to detect:** Header and body have no clickable links to GitHub, a portfolio, technical talks, published articles, or a written case study (or links are broken/blank like `linkedin.com/in/`).
+- **Why it hurts:** AI now lets candidates generate and blast out "30,000 resumes," so hiring managers have no way to verify you actually built anything.
+- **How to fix:** Add verifiable evidence: **GitHub, talks (*charlas*), articles (*artículos*), or a case study (*caso de estudio*)**.
+  - **Private company code workaround:** Most work code is proprietary and cannot be published. Build a focused side project in **2–3 weeks** on something you genuinely care about. It doesn't need to be massively complex—just something you are passionate enough to defend end-to-end (architecture, product decisions, trade-offs), which also demonstrates the rising **Product Engineer** mindset.
+
+### Error 3: Misspelled technology names (58% of CVs)
+- **Spanish label:** *"Nombres de tecnologías mal escritos"*
+- **How to detect:** Scan every technology name for typos, wrong spacing, or odd casing: `Javascipt`, `Postgre SQL`, `node`, `MySql`, `JAVA`, `.net`, or `Rost` instead of `Rust`.
+- **Why it hurts:** Recruiters and hiring managers Ctrl+F / keyword-search CVs. If a job description asks for **Rust** and a hiring manager searches `Rust` across candidate CVs, misspelling it with an `O` misses the search and loses the opportunity over a trivial fix.
+- **How to fix:** Write every technology **exactly as recruiters search for it**: `JavaScript`, `PostgreSQL`, `Node.js`, `MySQL`, `Java`, `C# / .NET`, `Rust`.
+
+### Error 4: Too long (3+ pages: 51%) & too many technologies (25+: 44%)
+- **Spanish label:** *"3 páginas o más (y 44% lista 25 tecnologías o más)"*
+- **How to detect:**
+  - CV exceeds 2 pages.
+  - Skills section lists 25+ technologies, includes non-engineering tools (`Microsoft Word`, `Excel`, `PowerPoint`, `Photoshop`, `Windows`), or uses self-rated progress bars `[Generic best practice]`.
+- **Why it hurts:** Hiring managers are reviewing ~30 other CVs at the same time. *"Cuando todo es especial, nada es especial"* ("When everything is special, nothing is special"). Listing 28 tools signals padding rather than depth.
+- **How to fix:**
+  - **Length:** Maximum **2 pages** (1–2 pages; cut references and hobbies first if spilling onto page 3).
+  - **Technology count:** Keep only technologies you can genuinely defend in a technical interview—**guideline: 10 to 15 technologies**. Cut office/OS filler and anything irrelevant to the target role.
+
+### Error 5: No focus — title mixes multiple roles (40% of CVs)
+- **Spanish label:** *"Sin enfoque: el título mezcla varios roles"*
+- **How to detect:** Headline/title stacks multiple specialties or buzzwords, e.g. `Software Developer | Programmer | Full Stack | Data | Cloud | Ninja Coder`.
+- **Why it hurts:** Even when a Full Stack engineer can do Backend work (especially with AI), if a hiring manager hiring a Backend Engineer compares two CVs with identical achievements—one titled `Full Stack` and one titled `Backend Engineer`—they will feel the `Backend Engineer` is more specialized and a better fit.
+- **How to fix:**
+  - **One objective per CV:** `specialty + company type` (e.g., `Backend Engineer · Node.js, AWS`).
+  - Maintain a small repertoire of **~3 tailored CV versions** (e.g., Backend, Full Stack, Data/Cloud) and swap quickly per application.
+
+---
+
+## 3. Additional core rules (AI, seniority, industry, structure, profile)
+
+### Naming AI tools with outcomes
+- **The gap:** Only **3 of 43 CVs** mention AI coding tools, despite **66%** of survey respondents using coding assistants or agents (Stack Overflow 2026) and roughly half of backend and data postings asking for them (JobGlance Nov 2026: **55%** backend, **48%** frontend).
+- **Real-world risk:** A founder/CEO who just raised capital opens your CV, hits Ctrl+F for `Claude`, finds nothing, and moves to the next candidate—even if you use it daily.
+- **Formula:** **tool name + what you did + measurable result** (*herramienta, qué hizo y resultado*), plus **verification/guardrails** (*cómo verificó el resultado*, e.g. code review and mandatory tests) for AI projects and team workflows.
+  - Before: *"Uso de herramientas modernas para mejorar la productividad."*
+  - After: *"Introduje Claude Code en el equipo con revisión de código y pruebas obligatorias; migramos 12 servicios de Java 8 a 21 en un trimestre, con un solo rollback."*
+- **Match the AI level to the role:** Distinguish between using AI to code, building with AI, and model-level work:
+  - **Level 1 (Using AI to code):** Claude / Claude Code, Cursor, Copilot — expected of everyone; show workflow, verification (code review, mandatory tests), and delivery impact.
+  - **Level 2 (Building with AI):** RAG, vector databases, MCPs, agentic systems — show architecture and how you verified the AI output (*"Un proyecto con IA, y cómo verificó el resultado"*).
+  - **Level 3 (Model-level / fine-tuning):** Only claim if you actually trained/fine-tuned models.
+  - Postings asking for both Level 1 and Level 2 tripled in one year (Dice, Oct 2025–Oct 2026); show whichever applies to your role.
+
+### Seniority signals
+- **Definition of senior:** Seniority is **not** defined by years of experience or putting "Senior" in your title. Some engineers spend 15 years turning coffee into code while others are making real technical decisions within 3 years.
+- **What proves seniority on a CV:**
+  - **Technical decisions with trade-offs** (*decisiones con trade-offs*) — why you chose approach A over B.
+  - **Scope** (*alcance*) — services, teams, stores, users, systems affected.
+  - **Production ownership** (*producción*) — shipping, reliability, rollbacks, owning mistakes (*"lideré este proyecto, tomé decisiones, lo arruiné aquí, lo que sea — postura de responsabilidad"*).
+  - **Mentoring & leadership** (*mentoría*) — e.g., *"Guié a 2 desarrolladores nuevos"* or *"Lideré un equipo de 5 personas para..."*
+
+### Industry & business context
+- Only **21%** of postings are pure software/internet (**38%** / ~40% with IT consultancies); **62% (~60%)** are non-tech/non-consultancy industries (finance, healthcare/pharma, defense/gov, manufacturing, retail, education, etc.).
+- **Rule:** Never hide domain experience under generic wording. If you worked in finance or retail, spell out the business context (e.g., *"reportes financieros en SQL"*, *"pagos para 200 tiendas"*). For a candidate applying to a US bank, prior financial reporting experience is worth gold (*"vale oro"*).
+
+### Structural & profile formatting rules
+- **Language:** Entire CV in **English** for US/remote roles. Zero Spanglish.
+- **Personal data (US vs. LATAM cultural norms):**
+  - **Remove:** photo (causes unconscious discrimination/bias), national ID (*cédula*), age, marital status (*estado civil*), nationality, street address. Including a photo or marital status is a local habit often inherited from family norms or unrelated sectors like automotive sales, **not** used in US tech hiring.
+  - **Keep:** City, timezone (*zona horaria*), email (`[Inferred from sample CV]` use a professional email, not `el.crack.dev99@example.com`), LinkedIn URL, and verifiable evidence links (GitHub/portfolio). Note: US-style header whitelists also omit phone numbers.
+- **Section order:** Usually put **Work Experience before Education** for working engineers, depending on who views the profile (*"dependiendo de quien vea el perfil"*, because experience is sometimes more important).
+- **Soft skills:** Never put a standalone list (*Liderazgo, puntualidad, trabajo en equipo...*). Credibility test: claiming *"soy un empleado esforzado y confiable"* proves nothing to a reader—prove soft skills inside experience bullets (e.g., *"Guié a 2 desarrolladores nuevos"*, *"Lideré un equipo de 5 personas..."*).
+- **Complete roles & consistent dates:**
+  - No empty roles, no copy-pasted generic bullets across roles (such as pasting `"Participé en reuniones diarias con el equipo usando metodología Scrum."` into two roles), and no vague one-liners (e.g., *"Páginas web para varios clientes"*). Include **2 role-specific, non-duplicated bullets per role** (*2 viñetas propias por puesto*).
+  - Use **one consistent date format** across the entire CV (e.g., `Mar 2022 – Nov 2022` / `mar 2022`, never mixing `2023 – Actualidad`, `Mar 2022 – Nov 2022`, `01/2021 – 12/2021`, `Junio 2019 – Dic. 2019`).
+- **Cut filler:** Remove references (*referencias* — supply only if requested), high school (*colegio* / science fair mentions), old/irrelevant courses (e.g., 2015 Excel, 2014 Scratch, 2017 food handling), hobbies, and `[Inferred from sample CV]` generic buzzword objective paragraphs.
+- **Focused title:** Single role title + core stack (e.g., `Backend Engineer · Node.js, AWS`), not a multi-role soup.
+- **Stack alignment:** Put the technologies job postings ask for at the **top** (cloud, CI/CD, APIs, testing), not buried below Office or legacy tools; avoid self-rated skill bars `[Generic best practice]`.
+- **Testing & deployments:** Replace vague *"...testing and deployments"* with specific test types, CI pipeline details, and defect/incident reductions (e.g., *"integration tests in the CI pipeline; regression incidents dropped from 6 to 2 per quarter"*).
+
+---
+
+## 4. What to prepare before applying
+
+Pre-application checklist (*"Qué preparar antes de aplicar"*):
+
+### What to have ready (*Qué tener listo*)
+1. **Verifiable evidence:** GitHub, talks, or a case study (if work code is private, build a 2–3 week side project you can defend end-to-end).
+2. **An AI project, and how you verified the result** (*Un proyecto con IA, y cómo verificó el resultado*).
+3. **One CV per role type, with measurable results** (*Un CV por tipo de puesto, con resultados medibles* — e.g., ~3 tailored versions).
+4. **LinkedIn aligned with your primary specialty** (*LinkedIn alineado con su especialidad principal*).
+
+### How to prepare (*Cómo prepararse*)
+Because the CV is capped at 2 pages, hiring managers use interviews to probe depth beyond the resume:
+1. **3 to 5 achievement stories with numbers** (*3 a 5 historias de logros con números*).
+2. **System design and interviews in English** (*Diseño de sistemas y entrevistas en inglés*) — system design questions are now standard/basic in interviews, and US roles interview in English.
+3. **Explain the business behind every project** (*Explicar el negocio detrás de cada proyecto*) — aligns with the rising **Product Engineer** profile: know *why* you built it, how the business works, and how to defend the product.
+
+---
+
+## 5. LinkedIn profile adaptation guide
+
+Every point below is tagged by provenance:
+- `[Core rule]` — primary audit-backed rule.
+- `[Adapted from core rules]` — primary CV rule translated to the corresponding LinkedIn section.
+- `[Generic best practice]` — standard LinkedIn convention.
+
+### Alignment principle
+- **Match your primary specialty** `[Core rule]`: Hiring managers frequently click your LinkedIn link immediately upon reading your CV to verify that your profile matches what you applied for—and that the CV isn't fabricated or mass-blasted.
+- **Include your LinkedIn URL in your CV header** `[Core rule]`: Make sure the URL is complete and working (not a stub like `linkedin.com/in/`).
+- **If you maintain multiple tailored CVs (e.g., Backend vs. Full Stack)** `[Adapted from core rules]`: Keep LinkedIn anchored to your **primary** specialty (`Backend Engineer`, etc.), while ensuring your Experience bullets truthfully support the adjacent roles you apply for so there is no contradiction when a hiring manager cross-checks.
+
+### Headline
+- **One clear specialty + core stack** `[Adapted from core rules]`: Use `<Primary Specialty> · <2–4 Core Technologies>` (e.g., `Backend Engineer · Node.js, Python, AWS`), mirroring the focused CV title rule.
+- **Avoid multi-role soup and buzzwords** `[Adapted from core rules]`: Drop `Developer | Programmer | Full Stack | Data | Cloud | Ninja Coder`.
+
+### About / summary
+- **Lead with specialty, domain, and proof—not adjectives** `[Adapted from core rules]`: Replace generic self-descriptions (*"passionate, proactive team player"*) with:
+  1. Target specialty and years/scope of production ownership.
+  2. Relevant industry/business domains (fintech/banking, healthcare, retail, etc.)—leveraging the ~60% non-tech hiring market.
+  3. 2–3 quantified achievements with numbers.
+  4. Concrete AI usage (Level 1 coding tools + verification workflow, and/or Level 2 RAG/MCP/agents if applicable).
+  5. Direct pointer to verifiable evidence (GitHub, talks, articles, case studies).
+
+### Experience
+- **Consistent titles, companies, and dates** `[Core rule: alignment check]` + `[Adapted from core rules]`: Match your CV's role timeline so hiring managers see zero red flags. No empty roles or vague freelance one-liners.
+- **Achievement bullets, not duty lists** `[Adapted from core rules]`: Apply **what you did + measurable result** (*qué hizo + resultado medible*), include **seniority signals** (technical decisions with trade-offs, scope, production reliability, mentoring), surface **industry/business context**, and name **AI tools with outcomes**.
+- **Embed soft skills in outcomes** `[Adapted from core rules]`: Show leadership/mentoring/collaboration inside role bullets rather than claiming them as traits.
+
+### Skills
+- **Exact recruiter-searchable spellings** `[Adapted from core rules]`: `JavaScript`, `PostgreSQL`, `Node.js`, `TypeScript`, `Python`, `AWS`, `Kubernetes`, `CI/CD`, `Terraform`, `Rust`—never typos or weird spacing.
+- **Prioritize high-demand skills for your area** `[Adapted from core rules]`: Pin your top defendable technologies (10–15 core skills aligned with JobGlance's top skills for your specialty) at the top; remove non-engineering filler (`Microsoft Word`, `Windows`, `PowerPoint`).
+
+### Featured / evidence & profile basics
+- **Featured section for verifiable evidence** `[Adapted from core rules]`: Pin your GitHub, 2–3 week side project, conference/meetup talks, technical articles, or written case studies.
+- **Language** `[Adapted from core rules]`: Write the profile in **English** if targeting US/remote roles (or maintain an English primary profile via LinkedIn's multi-language feature `[Generic best practice]`).
+- **Location & timezone** `[Adapted from core rules]`: Show city/country (and timezone compatibility for US remote roles if helpful).
+- **Profile photo** `[Generic best practice]`: Unlike US CVs—where photos are omitted to prevent bias (`[Core rule]`)—LinkedIn profiles normally include a clear, professional headshot.
+- **Recruiter search & profile polish** `[Generic best practice]`: For additional LinkedIn optimizations (recruiter search visibility, `Open to Work` recruiter-only setting, custom URL, banner, recommendations, activity, Creator Mode / `Connect` vs. `Follow` caveat, and Contact Info), see Section 7 of [general-best-practices.md](general-best-practices.md).
