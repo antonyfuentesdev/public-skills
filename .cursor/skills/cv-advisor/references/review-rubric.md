@@ -1,6 +1,6 @@
 # CV & LinkedIn review rubric and output template
 
-Use this rubric and output template when auditing a candidate's CV and/or LinkedIn profile. Respond in the user's language (English or Spanish), keeping all findings concrete and citing only verified data from [market-data.md](market-data.md).
+Use this rubric and output template when auditing a candidate's CV and/or LinkedIn profile. Respond in the user's language (English or Spanish), keeping all findings concrete and citing only verified data from [market-data.md](market-data.md) (software track only; for other role families say once that you have no verified market data and cite none). Pick the role family first and read [role-families.md](role-families.md): rows 3, 5, and 6 below flex by family, and the other rows apply to everyone.
 
 ---
 
@@ -12,10 +12,10 @@ Rate each item from the canonical 6-step checklist in [SKILL.md](../SKILL.md#the
 | --- | --- | --- | --- | --- |
 | 1 | **One specialty** (*Una especialidad*) | Single clear title and framing matching one target role + company type. | Mostly aligned, but mixes secondary roles or vague phrasing. | Multi-role soup (`Full Stack \| Data \| Cloud \| Ninja`) or no clear target. |
 | 2 | **Measurable results** (*Resultados medibles*) | Most/all experience bullets follow **what you did + measurable result** with real numbers. | Some bullets have numbers, but several remain task/duty descriptions. | Zero or almost zero numbers; reads like a job description. |
-| 3 | **AI usage by name & result** (*IA con nombre y resultado*) | Names specific AI tools (Level 1) and/or AI systems (Level 2) with verification/guardrails and measurable outcome. | Mentions AI vaguely ("modern tools", "AI-assisted") without tool name, verification, or result. | No mention of AI tools or projects despite using them. |
-| 4 | **Length & defendable stack** (*2 páginas; 10–15 tecnologías*) | Max 2 pages; 10–15 defendable technologies spelled exactly as recruiters search; high-demand skills first; no filler. | 2 pages, but stack is bloated (>15), misaligned, has minor typos, or includes filler. | 3+ pages, 25+ technologies, misspelled tech names, or Office/OS filler. |
-| 5 | **Verifiable evidence** (*Evidencia verificable*) | Working links to GitHub, talks, articles, or a case study (or a solid side project). | Link exists but is empty, outdated, or uncurated. | No GitHub, portfolio, talks, articles, or case study. |
-| 6 | **Seniority signals** (*Decisiones, alcance y producción*) | Shows technical decisions with trade-offs, system scope, production reliability/ownership, and mentoring/leadership. | Implies seniority via title or years only, with sparse scope/decision detail. | Pure task execution with zero decisions, scope, production impact, or mentoring (flag especially for 5+ yr roles). |
+| 3 | **AI & tools by name & result** (*IA con nombre y resultado*) | Names specific AI tools (Level 1) and/or AI systems (Level 2) with verification/guardrails and measurable outcome. Other families: names the work systems (CRM, ERP, ticketing) with a result; AI only if really used. | Mentions AI or tools vaguely ("modern tools", "AI-assisted") without name, verification, or result. | No mention of AI tools or projects despite using them (other families: no named tools at all). |
+| 4 | **Length & defendable stack** (*2 páginas; 10–15 tecnologías*) | Max 2 pages; 10–15 defendable technologies (other families: only the tools and credentials the target role asks for) spelled exactly as recruiters search; high-demand skills first; no filler. | 2 pages, but stack is bloated (>15), misaligned, has minor typos, or includes filler. | 3+ pages, 25+ technologies, misspelled tech names, or Office/OS filler on a software CV. |
+| 5 | **Verifiable evidence** (*Evidencia verificable*) | Working links to GitHub, talks, articles, or a case study (or a solid side project). Other families: complete LinkedIn with written recommendations, certifications with name and year, references ready when asked. | Link exists but is empty, outdated, or uncurated (other families: LinkedIn thin or no recommendations). | No GitHub, portfolio, talks, articles, or case study (other families: no LinkedIn, certifications, or recommendations to check). |
+| 6 | **Seniority signals** (*Decisiones, alcance y producción*) | Shows technical decisions with trade-offs, system scope, production reliability/ownership, and mentoring/leadership (other families: scope of accounts, team, budget, or volume; process changes owned; people trained). | Implies seniority via title or years only, with sparse scope/decision detail. | Pure task execution with zero decisions, scope, production impact, or mentoring (flag especially for 5+ yr roles). |
 
 ---
 
@@ -24,10 +24,10 @@ Rate each item from the canonical 6-step checklist in [SKILL.md](../SKILL.md#the
 Mark each item **OK** or **Fix** during the review. Full rules, examples, and cultural norms live in [checklist.md](checklist.md#structural--profile-formatting-rules) and [checklist.md](checklist.md#5-linkedin-profile-adaptation-guide).
 
 ### Structure (*La estructura*)
-- [ ] **Language & length:** 100% English for US/remote roles (zero Spanglish); ≤ 2 pages.
+- [ ] **Language & length:** 100% English for US/remote roles (zero Spanglish, no Spanish line under a degree, title, or company; degrees written as their English equivalent); ≤ 2 pages.
 - [ ] **Personal data:** City, timezone, professional email (`[Inferred from sample CV]`), working LinkedIn URL only (no photo, national ID, age, marital status, nationality, street address; phone omitted from US-style whitelist).
-- [ ] **Section order & roles:** Work experience before education (when appropriate for the viewer); 2 role-specific, non-duplicated bullets per role; one consistent date format.
-- [ ] **Stack, soft skills & filler:** 10–15 exact-spelled technologies (no Office/OS filler, no skill bars `[Generic best practice]`); no standalone soft-skills list; references, high school, old/irrelevant courses, hobbies, and generic objective paragraph (`[Inferred from sample CV]`) removed.
+- [ ] **Section order & roles:** Work experience before education (when appropriate for the viewer); 2 role-specific, non-duplicated bullets per role; one consistent date format; every bullet in the current role in the present tense and ended roles in the past tense; no education or certification line with a dangling `·` where a date is missing.
+- [ ] **Stack, soft skills & filler:** 10–15 exact-spelled technologies (no Office/OS filler on software CVs, no skill bars `[Generic best practice]`; other families list the role's tools and credentials, Excel included when the role needs it); no standalone soft-skills list; references, high school, old/irrelevant courses, hobbies, and generic objective paragraph (`[Inferred from sample CV]`) removed.
 
 ### Profile (*El perfil*)
 - [ ] **Focused title & stack order:** Single role title + core stack; market-demanded skills first (cloud, CI/CD, APIs, testing).
@@ -41,8 +41,8 @@ Mark each item **OK** or **Fix** during the review. Full rules, examples, and cu
 
 ### Optional complementary checks (`[Generic best practice]` — see [general-best-practices.md](general-best-practices.md))
 - [ ] **ATS & parseability** `[Generic best practice]`: Single column, standard headings, no tables/graphics/text-in-images, text-selectable PDF, clean filename, passes plain-text copy-paste check.
-- [ ] **LATAM / US-remote positioning** `[Generic best practice]`: UTC + US time-zone overlap, clear English level, US date/number formats (`35.5%`, `10,000`), contractor/EOR clarity when relevant.
-- [ ] **GitHub & portfolio hygiene** `[Generic best practice]`: 4–6 relevant pinned repos with scannable READMEs/demos; consistent titles/dates across CV, LinkedIn, and GitHub.
+- [ ] **LATAM / US-remote positioning** `[Generic best practice]`: for US remote targets, one availability line built from the candidate's own time zone and hours (`Open to remote · UTC-6, overlaps US Central/Eastern hours`); clear English level, US date/number formats (`35.5%`, `10,000`), contractor/EOR clarity when relevant.
+- [ ] **GitHub & portfolio hygiene (engineers)** `[Generic best practice]`: 4–6 relevant pinned repos with scannable READMEs/demos; consistent titles/dates across CV, LinkedIn, and GitHub.
 - [ ] **LinkedIn recruiter-search extras** `[Generic best practice]`: Custom URL, `Open to Work` (recruiters-only if employed), banner, 2–3 specific recommendations, `Connect` as primary button, Contact Info filled.
 - [ ] **Final pre-send QA & ethical AI check** `[Generic best practice]`: Consistent verb tense (present for current role, past for prior roles), all links click-tested, zero fabricated metrics or AI-slop phrasing.
 
@@ -63,9 +63,9 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 | --- | --- | --- | --- |
 | 1 | One specialty | {Pass / Needs Work / Missing} | {Specific finding} |
 | 2 | Measurable results | {Pass / Needs Work / Missing} | {Count of bullets with numbers vs. total} |
-| 3 | AI usage (name + result) | {Pass / Needs Work / Missing} | {Level 1 / Level 2 present or missing} |
+| 3 | AI & tools (name + result) | {Pass / Needs Work / Missing} | {Level 1 / Level 2 present or missing; other families: tools named or not} |
 | 4 | Length & stack (≤2p, 10–15 techs) | {Pass / Needs Work / Missing} | {Page count, tech count, typos found} |
-| 5 | Verifiable evidence | {Pass / Needs Work / Missing} | {GitHub / talks / articles / case study status} |
+| 5 | Verifiable evidence | {Pass / Needs Work / Missing} | {GitHub / talks / articles / case study status; other families: LinkedIn, recommendations, certifications} |
 | 6 | Seniority signals | {Pass / Needs Work / Missing} | {Decisions, trade-offs, scope, production, mentoring} |
 
 ## 2. Market-Fit Calibration
@@ -74,6 +74,7 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 - **Top-skill alignment:** {Comparison against JobGlance top-4 skills for this area; highlight gaps or buried strengths.}
 - **Company-type fit:** {Tailoring for startup vs. IT consultancy vs. large enterprise vs. older company.}
 - **Industry leverage:** {Domain experience to highlight for non-software/non-consultancy employers.}
+*(Other role families: replace this whole section with one line, "No verified US market data for this role family; calibrated on the target posting and standard resume practice," and cite no statistic.)*
 
 ## 3. 5 Frequent Errors Audit
 *(Audit criteria and canonical 43-CV rates live in checklist.md §2; report Detected / Clear without dumping all audit percentages.)*
@@ -152,15 +153,17 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 ```markdown
 # {Full Name}
 **{Single Target Title · Core Stack}**
-{City, Country (UTC-X · US Timezone Overlap)} · {email} · {linkedin.com/in/handle} · {github.com/handle}
+{City, Country} · {email} · {linkedin.com/in/handle} · {github.com/handle (engineers; drop if none)}
+{Open to remote · UTC-X, overlaps US ... hours — US remote targets only, from the candidate's own time zone and hours}
 
 ## Skills
 - **Core:** {Top market-demanded technologies for target role, exact recruiter spelling, up to 10–15 total}
 - **Cloud / DevOps / Testing / AI:** {Defendable tools only}
+*(Other families: group the role's tools and credentials, e.g., `CRM & Sales Tools`, `ERP & Reporting`, `Support Platforms`.)*
 
 ## Experience
 ### {Role Title} — {Company} ({Industry/Domain}) | {Mon YYYY – Present}
-- {Action verb + what you did + measurable result / business context}
+- {Action verb (present tense in the current role) + what you did + measurable result / business context}
 - {AI tool named + what you did + verification/guardrails + measurable result}
 - {Seniority signal: decision with trade-offs, production ownership, or mentoring}
 
@@ -172,15 +175,15 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 - {Problem solved, architecture/stack, tests/AI verification, and observable/quantified proof}
 
 ## Education & Languages
-- **{Degree / Bootcamp}** — {Institution} | {YYYY – YYYY}
+- **{Degree / Bootcamp, English equivalent only}** — {Institution} | {YYYY – YYYY, or omit the date and the separator}
 - **Languages:** {Spanish (Native) · English (Level)}
 ```
 
 ### Ready-to-paste LinkedIn draft block (`[Generic best practice]`)
 ```markdown
-- **Headline** `[Adapted from core rules]`: `{Primary Specialty} · {2–4 Core Technologies}`
+- **Headline** `[Adapted from core rules]`: `{Primary Specialty} · {2–4 Core Technologies or Segment}`
 - **About** `[Adapted from core rules]`: {3–5 plain sentences: specialty + domain context + 2–3 quantified results + AI tool usage/verification + verifiable evidence link}
 - **Experience** `[Adapted from core rules]`: {Consistent titles/companies/dates matching CV, with achievement bullets}
 - **Skills (top pinned, exact spelling)** `[Adapted from core rules]`: {Up to 10–15 defendable skills}
-- **Featured** `[Adapted from core rules]` `[Generic best practice]`: {Pinned GitHub repos, live demo, talk, article, or case study}
+- **Featured** `[Adapted from core rules]` `[Generic best practice]`: {Pinned GitHub repos, live demo, talk, article, or case study; other families: certifications, awards, work sample, recommendations}
 ```

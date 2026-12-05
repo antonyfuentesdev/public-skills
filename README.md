@@ -6,7 +6,7 @@ A collection of Cursor skills I use and share with the community. Grab whatever 
 
 | Skill | What it does |
 | --- | --- |
-| [`cv-advisor`](.cursor/skills/cv-advisor/SKILL.md) | Reviews, rewrites, and builds software engineer CVs and LinkedIn profiles, especially for LATAM developers applying to US and remote roles. Backed by US hiring market data, a 43-CV audit, an interview guide to surface forgotten metrics, and an ATS-safe HTML/PDF resume template. |
+| [`cv-advisor`](.cursor/skills/cv-advisor/SKILL.md) | Reviews, rewrites, and builds CVs and LinkedIn profiles for software, sales, accounting and finance, customer support, and other roles, especially for LATAM candidates applying to US and remote roles. The software track is backed by US hiring market data and a 43-CV audit; other roles use general best practices only. Includes an interview guide to surface forgotten metrics and an ATS-safe HTML/PDF resume template. |
 | [`human-writing`](.cursor/skills/human-writing/SKILL.md) | Writes and edits prose (posts, docs, PR descriptions, emails, chat replies) so it stays clear, specific, and free of common AI writing habits. Built from `@XCreators`' article guide, Andrej Karpathy's "80% ASD-STE100" tip, and Wikipedia's *Signs of AI writing*. |
 
 ## How to use

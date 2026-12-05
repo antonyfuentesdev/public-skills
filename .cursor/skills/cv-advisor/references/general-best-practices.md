@@ -1,6 +1,6 @@
 # General resume & LinkedIn best practices (`[Generic best practice]`)
 
-Well-established resume, LinkedIn, and job-search practices that complement the core audit-backed rules in [checklist.md](checklist.md).
+Well-established resume, LinkedIn, and job-search practices that complement the core audit-backed rules in [checklist.md](checklist.md). Examples lean toward engineers; for sales, accounting and finance, customer support, and other roles see [role-families.md](role-families.md).
 
 > **Precedence rule:** Every item in this file is a `[Generic best practice]`. Where a general practice could conflict with a core rule (such as page length or skill counts), **the core rule remains primary** and the nuance is noted explicitly. No unverified statistics are cited here.
 
@@ -32,7 +32,8 @@ These frameworks complement the core bullet formula (*qué hizo + resultado medi
 - **Action Verb + Scope + Result** `[Generic best practice]`: Start every bullet with a concrete action verb, state the technical/business scope, and end with the outcome (e.g., *"Architected idempotent webhook ingestion for 40+ merchant integrations, eliminating duplicate billing retries"*).
 - **Google's XYZ formula** `[Generic best practice]` *(attributed to former Google SVP of People Operations Laszlo Bock)*: *"Accomplished [X] as measured by [Y], by doing [Z]."* Keeps the impact front and center.
 - **STAR for drafting and interview stories** `[Generic best practice]`: Use **Situation, Task, Action, Result** to flesh out the 3–5 interview achievement stories, then compress Action + Result into 1–2 lines for the CV bullet.
-- **Use strong, concrete verbs** `[Generic best practice]`: Replace weak duty openers (`Responsible for`, `Helped with`, `Worked on`, `Assisted`) with specific engineering verbs (`Built`, `Designed`, `Migrated`, `Reduced`, `Automated`, `Led`, `Mentored`, `Debugged`, `Cut`).
+- **Use strong, concrete verbs** `[Generic best practice]`: Replace weak duty openers (`Responsible for`, `Helped with`, `Worked on`, `Assisted`) with specific verbs: engineering (`Build`, `Design`, `Migrate`, `Reduce`, `Automate`, `Lead`, `Mentor`, `Debug`, `Cut`), sales (`Close`, `Prospect`, `Negotiate`, `Expand`), accounting (`Reconcile`, `Close`, `Audit`, `Forecast`), support (`Resolve`, `Escalate`, `Coach`, `Retain`).
+- **Match the tense to the role** `[Generic best practice]`: Current role in the present tense for every bullet, ended roles in the past tense (the verbs above are shown in the present). Rule and examples live in [checklist.md](checklist.md#structural--profile-formatting-rules).
 - **How to quantify honestly when exact numbers aren't available** `[Generic best practice]`: If you no longer have access to internal dashboards, never fabricate a percentage. Instead use honest, defensible proxies:
   - **Approximate ranges:** *"~200–300 daily active stores"*, *"10+ microservices."*
   - **Scale and scope:** team size, number of endpoints/repos/clients, data volume, user count.
@@ -41,9 +42,9 @@ These frameworks complement the core bullet formula (*qué hizo + resultado medi
 
 ---
 
-## 4. Remote & US-role positioning for LATAM candidates
+## 4. Remote & US-role positioning for LATAM candidates (all role families)
 
-- **State US time-zone overlap clearly** `[Generic best practice]`: US remote hiring managers care about real-time collaboration hours. Write your location line with both UTC offset and US overlap, e.g. `San José, Costa Rica (UTC-6 · US Central overlap)` or `Bogotá, Colombia (UTC-5 · US Eastern overlap)`.
+- **Add an availability line when you target US remote work** `[Generic best practice]`: US remote hiring managers care about real-time collaboration hours. Keep the location line to city and country, and add one separate line under the contact lines, e.g. `Open to remote · UTC-6, overlaps US Central/Eastern hours` or `Open to remote · UTC-5, overlaps US Eastern hours`. Use the time zone and hours the candidate gives you, claim only the overlap that follows from them, and never invent hours. Leave the line out for local or non-US targets.
 - **State English proficiency clearly and honestly** `[Generic best practice]`: Use recognizable labels (`English: Fluent (C1)` or `Professional Working Proficiency`) rather than vague or self-diminishing labels. If your entire CV is in clean English and you interview fluently in English, keep the language line concise and accurate.
 - **Clarify remote engagement / work-authorization model when helpful** `[Generic best practice]`: If applying to US companies from LATAM, be transparent when asked (or in a brief note/header if appropriate) about contractor/B2B or Employer-of-Record (EOR) readiness, and never imply US work authorization you do not hold.
 - **Use US date and number conventions** `[Generic best practice]`: On English CVs for US roles, format dates as `Mar 2022 – Present` (not `03/2022` or `Actualidad`), use a **period for decimals** (`35.5%`, `99.9%`) and a **comma for thousands** (`10,000`), not Spanish `35,5%` / `10.000`.
@@ -64,7 +65,9 @@ These frameworks complement the core bullet formula (*qué hizo + resultado medi
 
 ---
 
-## 6. GitHub, portfolio & cross-platform hygiene
+## 6. GitHub, portfolio & cross-platform hygiene (engineers and other technical roles)
+
+*Sales, accounting, and support candidates skip the GitHub items: use LinkedIn recommendations, certifications, and awards instead (see [role-families.md](role-families.md)). The cross-platform consistency point applies to everyone.*
 
 - **Curate your pinned GitHub repositories** `[Generic best practice]`: Pin 4–6 repositories that match your target specialty (including any 2–3 week side project built to compensate for proprietary work code). Unpin tutorial forks, empty repos, or unrelated experiments.
 - **Write scannable READMEs** `[Generic best practice]`: Each pinned repo should have a clear README covering: (1) problem solved, (2) architecture overview or diagram, (3) tech stack, (4) how to run/test locally, and (5) screenshots, demo GIF, or a working live URL.
@@ -83,9 +86,9 @@ These complement the core LinkedIn alignment rule and the adapted LinkedIn guide
 - **Add a simple, relevant banner image** `[Generic best practice]`: Replace the default gray banner with a clean, minimal graphic (or subtle specialty/stack tagline) that looks polished without visual clutter.
 - **Curate the `Featured` section** `[Generic best practice]`: Pin 2–4 high-signal items—your best GitHub repo, live demo, technical article, talk recording, or case study.
 - **Request 2–3 specific written recommendations** `[Generic best practice]`: Ask a former manager, tech lead, or senior peer to mention a concrete project, technical decision, or collaboration outcome rather than generic praise.
-- **Show light, authentic technical activity** `[Generic best practice]`: Occasional concise posts or thoughtful comments about engineering problems you solved, architecture trade-offs, or AI workflows reinforce credibility when a hiring manager inspects your profile.
+- **Show light, authentic role-relevant activity** `[Generic best practice]`: Occasional concise posts or thoughtful comments about problems you solved (engineering trade-offs and AI workflows for engineers; deals, closes, or customer cases for other roles, with confidential details removed) reinforce credibility when a hiring manager inspects your profile.
 - **Creator Mode caveat** `[Generic best practice]`: LinkedIn retired the standalone Creator Mode toggle in 2024 and moved creator tools and the primary `Follow` vs. `Connect` button into standard profile settings. For active job seekers, keeping **`Connect`** (rather than `Follow`) as the primary button generally reduces friction for recruiters and hiring managers reaching out.
-- **Complete the `Contact Info` section** `[Generic best practice]`: Add your professional email, GitHub URL, and personal site/portfolio so recruiters can reach you without hitting InMail limits.
+- **Complete the `Contact Info` section** `[Generic best practice]`: Add your professional email, personal site/portfolio, and GitHub URL if you are an engineer, so recruiters can reach you without hitting InMail limits.
 
 ---
 
@@ -101,7 +104,8 @@ These complement the core LinkedIn alignment rule and the adapted LinkedIn guide
 Run this pass before exporting and submitting any CV `[Generic best practice]`:
 
 - [ ] **Spelling & grammar:** Zero typos in prose or technology names (`JavaScript`, `PostgreSQL`, `TypeScript`, `Kubernetes`). `[Generic best practice]`
-- [ ] **Consistent verb tense:** Present tense for your current role; past tense for all completed roles. `[Generic best practice]`
+- [ ] **Consistent verb tense:** Every bullet in the current role in the present tense (ongoing duties and finished wins alike); past tense for all completed roles; no mixing inside one role. `[Generic best practice]`
+- [ ] **One language, English-only credentials:** No Spanish second line under a degree, title, or company; no `·` left behind where a date was deleted. `[Generic best practice]`
 - [ ] **Consistent dates & formatting:** Identical date format (`Mar 2022 – Nov 2022`), bullet style, spacing, and alignment throughout. `[Generic best practice]`
 - [ ] **Clickable links verified:** Test every link in the exported PDF (LinkedIn, GitHub, email `mailto:`, portfolio, talks, demos). `[Generic best practice]`
 - [ ] **File & parseability verified:** Clean filename, opens cleanly on another viewer/device, and passes the plain-text copy-paste check. `[Generic best practice]`

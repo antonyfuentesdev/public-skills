@@ -2,6 +2,8 @@
 
 Verified statistics, sources, sample sizes, dates, and hiring-market context for US software engineering roles and the 43-CV audit.
 
+> **Scope:** Software engineering only. This skill has no verified market data for sales, accounting and finance, customer support, or other role families. Never apply these numbers to them; tell the user once that no verified data exists for their field and advise from the target posting and general best practices.
+
 ---
 
 ## 1. Data sources & sample sizes

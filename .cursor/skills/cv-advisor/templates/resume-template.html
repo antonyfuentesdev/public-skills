@@ -262,7 +262,7 @@
       <p class="contact">
         <!-- URL placeholders omit https:// so href stays a valid HTTPS link while visible text stays clean -->
         <a href="https://{linkedin_url}">{linkedin_url}</a>
-        <!-- OPTIONAL: github_url -->
+        <!-- OPTIONAL: github_url (engineers and other technical roles) -->
         <span class="sep">&middot;</span>
         <a href="https://{github_url}">{github_url}</a>
         <!-- END OPTIONAL: github_url -->
@@ -271,9 +271,12 @@
         <a href="https://{portfolio_url}">{portfolio_url}</a>
         <!-- END OPTIONAL: portfolio_url -->
       </p>
+      <!-- OPTIONAL: availability (US remote targets only; built from the time zone and hours the candidate gave you, never invented; delete the whole block otherwise) -->
+      <p class="contact">{availability}</p>
+      <!-- END OPTIONAL: availability -->
     </header>
 
-    <!-- OPTIONAL: summary (2-3 concrete lines: specialty, domain, proof, AI workflow; delete section if unused; never write a generic objective) -->
+    <!-- OPTIONAL: summary (2-3 concrete lines: specialty, domain, proof, and AI workflow when real; delete section if unused; never write a generic objective) -->
     <section aria-label="Summary">
       <h2>Summary</h2>
       <p class="summary-text">{summary}</p>
@@ -282,14 +285,14 @@
 
     <section aria-label="Skills">
       <h2>Skills</h2>
-      <!-- REPEAT: skill_group (keep total defendable technologies to 10-15 across all groups; 6-9 is fine for juniors) -->
+      <!-- REPEAT: skill_group (software: keep total defendable technologies to 10-15 across all groups, 6-9 is fine for juniors; other roles: only the tools and credentials the target role asks for) -->
       <p class="skill-row"><span class="skill-category">{skill_category}:</span> {skill_list}</p>
       <!-- END REPEAT: skill_group -->
     </section>
 
     <section aria-label="Experience">
       <h2>Experience</h2>
-      <!-- REPEAT: role (reverse-chronological; 2+ role-specific quantified bullets per role) -->
+      <!-- REPEAT: role (reverse-chronological; 2+ role-specific quantified bullets per role; present tense for every bullet when the role ends in Present, past tense when it has an end date) -->
       <article class="entry">
         <p class="entry-header"><span class="entry-primary">{role_title}</span> <span class="entry-company">&mdash; {company}</span><!-- OPTIONAL: company_context --> <span class="entry-context">({company_context})</span><!-- END OPTIONAL: company_context --></p>
         <p class="entry-subline"><span class="entry-meta">{role_dates}</span><!-- OPTIONAL: role_location --> <span class="sep">&middot;</span> <span>{role_location}</span><!-- END OPTIONAL: role_location --></p>
@@ -311,7 +314,7 @@
     </section>
     <!-- END OPTIONAL: earlier_experience -->
 
-    <!-- OPTIONAL: projects (move above Experience for juniors without formal roles; include a 2-3 week side project if work code is private) -->
+    <!-- OPTIONAL: projects (move above Experience for juniors without formal roles; for engineers, include a 2-3 week side project if work code is private; other roles usually delete this section) -->
     <section aria-label="Projects">
       <h2>Projects</h2>
       <!-- REPEAT: project -->
@@ -330,9 +333,9 @@
 
     <section aria-label="Education">
       <h2>Education</h2>
-      <!-- REPEAT: education (omit high school and old/irrelevant courses) -->
+      <!-- REPEAT: education (English equivalent of the degree only, no second-language line; omit high school and old/irrelevant courses) -->
       <article class="entry">
-        <p class="compact-row"><span class="entry-primary">{degree} <span class="entry-company">&mdash; {institution}</span></span> <span class="sep">&middot;</span> <span class="compact-date">{education_dates}</span></p>
+        <p class="compact-row"><span class="entry-primary">{degree} <span class="entry-company">&mdash; {institution}</span></span><!-- OPTIONAL: education_dates (delete the whole block, separator included, when there is no confirmed date) --> <span class="sep">&middot;</span> <span class="compact-date">{education_dates}</span><!-- END OPTIONAL: education_dates --></p>
         <!-- OPTIONAL: education_detail -->
         <p class="entry-subline">{education_detail}</p>
         <!-- END OPTIONAL: education_detail -->
@@ -340,11 +343,11 @@
       <!-- END REPEAT: education -->
     </section>
 
-    <!-- OPTIONAL: certifications (current, role-relevant technical certifications only) -->
+    <!-- OPTIONAL: certifications (current, role-relevant certifications only, technical or professional, held and written in English) -->
     <section aria-label="Certifications">
       <h2>Certifications</h2>
       <!-- REPEAT: certification -->
-      <p class="compact-row"><span class="compact-title">{certification_name}</span> <span class="compact-org">&mdash; {certification_issuer}</span> <span class="sep">&middot;</span> <span class="compact-date">{certification_year}</span></p>
+      <p class="compact-row"><span class="compact-title">{certification_name}</span> <span class="compact-org">&mdash; {certification_issuer}</span><!-- OPTIONAL: certification_year (delete the whole block, separator included, when the year is unknown) --> <span class="sep">&middot;</span> <span class="compact-date">{certification_year}</span><!-- END OPTIONAL: certification_year --></p>
       <!-- END REPEAT: certification -->
     </section>
     <!-- END OPTIONAL: certifications -->

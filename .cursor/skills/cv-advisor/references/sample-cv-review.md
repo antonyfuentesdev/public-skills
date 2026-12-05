@@ -2,7 +2,7 @@
 
 > **Fictional disclaimer:** *"CV ficticio: la persona, las empresas y los datos son inventados."* Daniel Alejandro Mora Quesada, all companies, schools, and references below are fictional, used as a worked review example.
 
-- **Target persona:** Fictional developer with **6 years of experience** targeting a **backend role at a US bank** (*un puesto de backend en un banco de EE.UU.*).
+- **Target persona:** Fictional developer with **6 years of experience** targeting a **backend role at a US bank** (*un puesto de backend en un banco de EE.UU.*). This is a software-track example; other role families follow [role-families.md](role-families.md).
 
 ---
 
@@ -73,6 +73,7 @@
 | **Incomplete roles** (*Puestos incompletos*) | 1 empty role and 4 different date formats (plus duplicated Scrum bullet across two roles) | **2 role-specific, non-duplicated bullets per role** (*2 viñetas propias por puesto*); consistent dates like `"mar 2022"` |
 | **References & filler** (*Referencias y relleno*) | References, high school, old/irrelevant courses | Remove; **maximum 2 pages** |
 | **Personal data** (*Datos personales*) | National ID (*cédula*), age, photo, marital status (phone also omitted from whitelist) | City, timezone, email, and LinkedIn; **entire CV in English** |
+| **Degree in Spanish** (*Título en español*) | `Bachillerato en Ingeniería en Computación, Universidad Tecnológica Nacional, 2014–2019` | `Bachelor's in Computer Engineering — Universidad Tecnológica Nacional` with the dates `2014 – 2019`; English equivalent only, no Spanish line underneath; the high-school entry is dropped |
 
 ---
 
@@ -99,10 +100,10 @@ Formula: **What you did + measurable result** (*Qué hizo + resultado medible*).
 - **Before (ES):** *"Responsable de desarrollar y mantener las aplicaciones web de la empresa."*
   *(EN equivalent: "Responsible for developing and maintaining the company's web applications.")*
 - **After (ES):** *"Construí el proceso de pago que usan más de 200 tiendas (React, Node, AWS) y reduje 35% el tiempo de carga."*
-  *(EN equivalent: "Built the checkout/payment flow used by 200+ stores (React, Node, AWS) and cut load time by 35%.")*
+  *(EN equivalent, present tense because this is the current role: "Build the checkout/payment flow used by 200+ stores (React, Node, AWS), cutting load time by 35%.")*
 
 ### Example 2: Unnamed "modern tools" to named AI tool + guardrails + result
 - **Before (ES):** *"Uso de herramientas modernas para mejorar la productividad."*
   *(EN equivalent: "Used modern tools to improve productivity.")*
 - **After (ES):** *"Introduje Claude Code en el equipo con revisión de código y pruebas obligatorias; migramos 12 servicios de Java 8 a 21 en un trimestre, con un solo rollback."*
-  *(EN equivalent: "Introduced Claude Code across the team with mandatory code review and tests; migrated 12 services from Java 8 to 21 in one quarter with a single rollback.")*
+  *(EN equivalent, present tense because this is the current role: "Introduce Claude Code across the team with mandatory code review and tests, migrating 12 services from Java 8 to 21 in one quarter with a single rollback.")*

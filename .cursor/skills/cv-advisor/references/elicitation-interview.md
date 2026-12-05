@@ -1,6 +1,6 @@
 # Conversational elicitation interview guide (`[Elicitation technique]` & `[Generic best practice]`)
 
-A structured, consent-based interviewing playbook for AI agents helping software engineers surface forgotten experience, technologies, metrics, business context, and AI tool usage before drafting or enriching a CV and LinkedIn profile.
+A structured, consent-based interviewing playbook for AI agents helping candidates surface forgotten experience, tools, metrics, business context, and AI tool usage before drafting or enriching a CV and LinkedIn profile. The question banks and recognition checklists 1–13 are the software track; Section 4b adds the same for sales, accounting and finance, and customer support. Identify the role family first ([role-families.md](role-families.md)).
 
 > **Why this exists:** Experienced engineers (for example, a 15-year developer) take daily tools, architecture decisions, incidents, and mentoring for granted and omit them under free recall. Junior engineers often dismiss class projects, internships, or prior non-tech work as "too small." Structured elicitation draws real, verifiable facts out through conversation.
 >
@@ -178,6 +178,23 @@ Present **only 1–2 relevant categories at a time** (never dump all 13 at once)
 
 ---
 
+## 4b. Recognition cues for other role families (`[Elicitation technique — Recognition Memory Cues]`)
+
+Use the same pacing as Section 4 (1–2 categories at a time). Ask for real numbers only; if the candidate no longer has them, use the honest proxies in [general-best-practices.md](general-best-practices.md#3-bullet-writing-frameworks--quantifying-without-exact-numbers) or a bracketed placeholder.
+
+- **Sales:** Tools (Salesforce, HubSpot, Outreach, Salesloft, Gong, Sales Navigator). Numbers (quota attainment, revenue or ARR closed, pipeline built, deal size, win rate, cycle length, rank on the team, territory or account count).
+  - **EN:** *"What was your quota last year, and where did you land against it? Any rank on the team or a deal you're proud of?"*
+  - **ES:** *"¿Cuál fue tu cuota el año pasado y cuánto lograste frente a ella? ¿Algún ranking en el equipo o una venta de la que te sientas orgulloso/a?"*
+- **Accounting & finance:** Tools (NetSuite, SAP, QuickBooks, Xero, Excel with the functions used, Power BI). Numbers (days to close, entities or ledgers, AP/AR volume, reconciliation accuracy, audit findings, budget size, savings found). Credentials (CPA, CMA, CIA, EA, ACCA, or the local license, held only).
+  - **EN:** *"How long does your month-end close take, how many entities or accounts are in it, and what did you change to make it faster or cleaner?"*
+  - **ES:** *"¿Cuánto tarda tu cierre de mes, cuántas entidades o cuentas incluye y qué cambiaste para hacerlo más rápido o más limpio?"*
+- **Customer support & success:** Tools (Zendesk, Intercom, Freshdesk, Salesforce Service Cloud, Five9, Genesys). Numbers (CSAT/NPS, first response and resolution time, volume per day, first-contact resolution, QA score, escalations, retention or renewals). Languages and shifts.
+  - **EN:** *"How many tickets or calls do you handle in a day, and what are your CSAT or QA numbers? Which customer case are you proudest of?"*
+  - **ES:** *"¿Cuántos tickets o llamadas atiendes al día y cuáles son tus números de CSAT o calidad? ¿De qué caso con un cliente te sientes más orgulloso/a?"*
+- **Other:** *"What would your manager say got better because of you: volume, speed, money, quality, or scale?"* / *"¿Qué diría tu jefe que mejoró gracias a ti: volumen, velocidad, dinero, calidad o escala?"*
+
+---
+
 ## 5. Running Fact-Sheet template (`[Generic best practice]`)
 
 Maintain this structured record in the **user's conversation language** during the interview (pre-populating from the existing CV in Mode B), then use it as the single source of truth for BOTH the English CV and LinkedIn profile:
@@ -187,8 +204,9 @@ Maintain this structured record in the **user's conversation language** during t
 
 ## 1. Target & Positioning
 - **Name:**
-- **Location & Timezone:** (e.g., San José, Costa Rica · UTC-6 · US Central overlap)
-- **Contact:** Email · LinkedIn URL · GitHub / Portfolio / Site
+- **Role family:** (Software/IT · Sales · Accounting & finance · Customer support · Other)
+- **Location & Timezone:** (city, country · UTC offset the candidate gives · hours they can overlap with US teams, confirmed by them; used for the availability line only when the target is US remote)
+- **Contact:** Email · LinkedIn URL · GitHub (engineers) / Portfolio / Site
 - **English Level:** (e.g., B1 / B2 / C1 Fluent; interview readiness note)
 - **Target Primary Specialty:** (One title, e.g., Backend Engineer · Node.js, AWS)
 - **Target Company Type & Industry:** (Startup 1–50 / IT Consultancy / Large >1,000 / Pre-1970; domain)
@@ -198,7 +216,7 @@ Maintain this structured record in the **user's conversation language** during t
 ## 2. Career Timeline & Role Deep Dives (Last 7–10 Years / Relevant Experience)
 ### Role 1: {Title} — {Company} ({Industry/Domain}) | {Mon YYYY – Mon YYYY}
 - **Team & Scope:** {Team size, product, users/customers}
-- **Stack Used:** {Verified technologies}
+- **Stack / Tools Used:** {Verified technologies or work systems}
 - **Key Achievements (Action + Result + Metrics):**
   - {Verified fact} (Status: verified | `[needs metric]`)
 - **Seniority / Ownership Signals:** {Decisions with trade-offs, production ownership/rollbacks, mentoring}
@@ -217,7 +235,7 @@ Maintain this structured record in the **user's conversation language** during t
 - **{Title} — {Company} ({Domain}) | {Mon YYYY – Mon YYYY}:** {Domain fluency, customer/ticket scale, bug escalation or ops impact}
 
 ## 5. Education & Relevant Certifications
-- **{Degree / Bootcamp} — {Institution} | {YYYY–YYYY}** *(omit high school and old/irrelevant courses)*
+- **{Degree / Bootcamp, English equivalent only} — {Institution} | {YYYY–YYYY, or no date}** *(omit high school and old/irrelevant courses; no Spanish line; if the degree level is unclear, ask once and never upgrade it)*
 
 ## 6. Verified Defendable Stack (Skills Section Target: up to 10–15; 6–9 fine for juniors)
 - **Primary (top of CV, aligned with JobGlance + target JD):**
@@ -225,7 +243,7 @@ Maintain this structured record in the **user's conversation language** during t
 - **Explicitly excluded (cannot defend or filler):**
 
 ## 7. Verifiable Evidence & Gaps
-- **Live links:** (GitHub pinned repos, talks, articles, case studies)
+- **Live links:** (GitHub pinned repos, talks, articles, case studies; other families: LinkedIn recommendations, certifications, awards, references ready when asked)
 - **If work code is private or zero workplace AI:** (2–3 week side-project idea using AI + tests)
 - **Open `[needs verification / metric]` flags:**
 
