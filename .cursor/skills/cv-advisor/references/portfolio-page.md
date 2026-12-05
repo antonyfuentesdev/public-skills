@@ -20,6 +20,7 @@ Before you write the Page, load your `canvas` skill and read its kit reference. 
 - If an item is missing, leave it out. No placeholders, no `[brackets]`, no "coming soon", no empty section.
 - Write in the user's CV language. For US or remote targets that is English only. Add the availability line only under the same rule as the CV (see checklist.md), from the time zone and hours the user gave.
 - Use the CV's tense rule: present tense for the current role.
+- **Grammatical person:** The About section uses natural first person with `I` (a personal site reads like you talking, the same voice as LinkedIn About). Experience one-liners keep the CV's implied-first-person style (action verb, no subject). Selected-work "What I did" and Result lines may use `I`. Never use third person. In Spanish, About uses natural first person; experience lines drop `Yo`.
 
 ## 3. Page structure
 
@@ -27,7 +28,7 @@ Set `width="column"`: it is a page people read top to bottom. Write `Page` with 
 
 | Section | Kit blocks | Notes |
 | --- | --- | --- |
-| About | `Text`, optional `Image` | Two to four sentences from the CV summary or headline. Add the availability line here when the CV has one. The `Image` is a photo the user sent. |
+| About | `Text`, optional `Image` | Two to four sentences in natural first person with `I`, drawn from the CV summary or headline (rephrase; do not paste the implied-first-person CV summary unchanged). Add the availability line here when the CV has one. The `Image` is a photo the user sent. |
 | Selected work | One `Section` per item, each with a `Properties` block | One or two items per recent role or project. Rows: Problem, What I did, Result. Skip a row you have no fact for. |
 | Skills | `Properties` | One row per group, values comma-separated. Same list as the CV, 10 to 15 items at most. |
 | Experience | `Rows` | `lead` is the date range, `title` is `Role · Company`, `detail` is one line of scope. Older roles stay as short as in "Earlier Experience". |
@@ -87,6 +88,6 @@ If the user needs their own domain or can't share publicly, offer to export the 
 - No placeholders, no raw `[brackets]`, no empty sections.
 - Every link is complete, starts with `https://`, and matches the CV.
 - No form, no fetch, no secrets, no phone number or home address unless the user asked for it.
-- Names, titles, dates, and tense match the CV. The language matches the CV.
+- Names, titles, dates, and tense match the CV. The language matches the CV. About is in first person with `I`; experience one-liners stay in implied first person.
 - It reads well in a narrow phone column: short sections, one-line items, no wide tables.
 - Say in the chat that the Page is private until they share it, and give the steps from section 6.

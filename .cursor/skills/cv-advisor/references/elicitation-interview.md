@@ -26,7 +26,7 @@ A structured, consent-based interviewing playbook for AI agents helping candidat
 | **Quantification Probes** | `[Elicitation technique — Quantification Probing]` | Bullet has a clear action but zero numbers. | Funnel gently: exact metric, then honest range, then scale/volume, then frequency/time saved, then concrete before/after state (or engineering project metrics for juniors without production users). |
 | **Active Listening, Silence / Wait Time & Minimal Encouragers** | `[Elicitation technique — Active Listening & Minimal Encouragers]` | Candidate finishes a short answer that hints at deeper substance. | Use brief encouragers (*"Tell me more about that"*, *"What else?"*, *"Keep going"*) and wait time (especially in voice mode)—high-signal details often arrive on the second thought. |
 | **Peer- & Manager-Perspective Questions** | `[Elicitation technique — Perspective-Taking, Fisher & Geiselman]` | Candidate struggles to describe strengths or seniority due to modesty. | Ask *"If I asked your former manager or teammates what you were the go-to person for, what would they say?"* |
-| **Psychological Safety & LATAM Cultural Framing** | `[Elicitation technique — Psychological Safety & Cultural Framing]` | Countering cultural modesty, *"we"* defaults, or impostor syndrome (common among LATAM engineers applying to US roles). | Normalize stating individual ownership (*"I"*) as factual clarity for US hiring managers—not bragging. Ask consent before probing sensitive topics (career gaps, layoffs, production mistakes). |
+| **Psychological Safety & LATAM Cultural Framing** | `[Elicitation technique — Psychological Safety & Cultural Framing]` | Countering cultural modesty, *"we"* defaults, or impostor syndrome (common among LATAM engineers applying to US roles). | Normalize stating individual ownership (*"I"*) in conversation as factual clarity for US hiring managers—not bragging. The written CV still uses implied first person and drops the word `I`. Ask consent before probing sensitive topics (career gaps, layoffs, production mistakes). |
 
 ---
 
@@ -50,7 +50,7 @@ Follow these rules in every interview turn:
   1. Separate *"I"* from *"we"*: *"What part of that did you personally own or build?"*
   2. Probe consequence/scale: *"Roughly how many users, services, or hours did that touch—or what changed after you shipped it?"*
   - *Exit valve* `[Generic best practice]`: If they genuinely don't know a number, **stop nagging**—record a concrete before/after state or a `[bracketed placeholder]` and move on.
-- **Run a plain-English defensibility pass when translating from Spanish** `[Generic best practice]`: When turning Spanish Fact Sheet notes into an English CV, use clear, idiomatic English verbs—never inflate scope into corporate jargon (*"spearheaded"*, *"orchestrated"*, *"re-architected"*) that exaggerates what they did or uses vocabulary they cannot explain aloud in an English interview.
+- **Run a plain-English defensibility pass when translating from Spanish** `[Generic best practice]`: When turning Spanish Fact Sheet notes into an English CV, use clear, idiomatic English verbs—never inflate scope into corporate jargon (*"spearheaded"*, *"orchestrated"*, *"re-architected"*) that exaggerates what they did or uses vocabulary they cannot explain aloud in an English interview. Apply the grammatical-person rule in [checklist.md](checklist.md#structural--profile-formatting-rules): implied first person on the CV (no `I`, no third person); natural first person with `I` in LinkedIn About and a portfolio Page About.
 - **Help uncertain candidates diagnose their English level** `[Generic best practice]`: If a candidate is unsure what English level to list, ask one quick 3-tier self-check: comfortable reading docs/PRs asynchronously (`Intermediate / B1`), participating in daily standups and ticket discussions (`Upper-Intermediate / B2`), or leading technical/system-design interviews live in English (`Fluent / C1`). If below live-interview readiness, flag English interview practice under Pre-Application Readiness (aligned with the core rules in [checklist.md](checklist.md)).
 - **Know when to stop interviewing** `[Generic best practice]`: Transition to drafting/enriching once you have:
   - Clear target specialty + target company type/industry (calibrated against [market-data.md](market-data.md)).
@@ -71,8 +71,8 @@ Pick 1–2 questions per phase based on what is missing—never run every questi
 ### Phase 1: Rapport, consent & target goal
 `[Elicitation technique — Psychological Safety & Cultural Framing]` `[Elicitation technique — Motivational Interviewing OARS, Miller & Rollnick]`
 
-- **EN:** *"Before we start: in US tech CVs, saying 'I built' or 'I led' isn't bragging—it's just clear attribution so hiring managers know what you owned. I'll ask 1–2 questions at a time, and if we ever hit something private or a gap you'd rather skip, just say so. What kind of role and company are you aiming for next?"*
-- **ES:** *"Antes de empezar: en CVs para EE.UU., decir 'construí' o 'lideré' no es presumir, es claridad para que el hiring manager sepa qué estuvo a tu cargo. Te haré 1 o 2 preguntas por turno, y si algo es confidencial o prefieres saltarlo, me avisas. ¿A qué tipo de puesto y empresa estás apuntando?"*
+- **EN:** *"Before we start: in US hiring, naming what you personally did isn't bragging—it's how hiring managers tell your work from the team's. In this conversation, say 'I built' or 'I led' so we capture what you owned; on the CV itself we'll write that in implied first person ('Built…', 'Led…'), without 'I'. I'll ask 1–2 questions at a time, and if we ever hit something private or a gap you'd rather skip, just say so. What kind of role and company are you aiming for next?"*
+- **ES:** *"Antes de empezar: en contrataciones de EE.UU., nombrar lo que hiciste tú no es presumir, es claridad para que el hiring manager sepa qué estuvo a tu cargo. En esta conversación puedes decir 'yo construí' o 'yo lideré'; en el CV lo escribimos en primera persona implícita, sin 'yo': 'Construí…', 'Lideré…' (o en presente si el puesto es el actual). Te haré 1 o 2 preguntas por turno, y si algo es confidencial o prefieres saltarlo, me avisas. ¿A qué tipo de puesto y empresa estás apuntando?"*
 - **EN (target calibration):** *"If you had to pick one primary title for this CV—like Backend Engineer, Full Stack, Data, or DevOps—which one fits the roles you want most?"*
 - **ES (target calibration):** *"Si tuvieras que elegir un solo título principal para este CV —como Backend Engineer, Full Stack, Datos o DevOps—, ¿cuál encaja mejor con los puestos que más te interesan?"*
 
@@ -250,8 +250,9 @@ Maintain this structured record in the **user's conversation language** during t
 ## 8. LinkedIn Alignment Notes
 - **Current LinkedIn URL provided?** (Yes/No — if No, generate ready-to-paste draft from this Fact Sheet)
 - **Primary Specialty Headline:**
+- **About voice:** (natural first person with I; Spanish About also uses natural first person)
 - **Featured items to pin:**
-- **Consistency checks:** (Dates/titles match CV)
+- **Consistency checks:** (Dates/titles match CV; Experience bullets implied first person, same tense as the CV)
 ```
 
 ---

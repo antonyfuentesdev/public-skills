@@ -21,7 +21,7 @@ From **43 real software CVs (37 senior)** in the Telescoped audit (**2023–2026
   - No numbers, percentages, scale, or before/after deltas anywhere in the bullet (only **33%** of audited CVs have even one number).
 - **Why it hurts:** Hiring managers already assume you worked on the company's app; duty lists don't answer *"What did you improve? Why should I pick you?"* Numbers break up a wall of text visually—seeing *"15%"* makes a reader stop and want to learn more.
 - **How to fix:** Rewrite every bullet as **what you did + measurable result** (*qué hizo + resultado medible*).
-  - Example: *"Responsable de desarrollar y mantener las aplicaciones web de la empresa."* rewritten to *"Construí el proceso de pago que usan más de 200 tiendas (React, Node, AWS) y reduje 35% el tiempo de carga."*
+  - Example: *"Responsable de desarrollar y mantener las aplicaciones web de la empresa."* rewritten to *"Construyo el proceso de pago que usan más de 200 tiendas (React, Node, AWS) y reduzco 35% el tiempo de carga."* (present tense, current role; implied first person, no `Yo`)
   - Example: *"Built a process that increased PR efficiency/speed by 15%."* (past tense, as for an ended role; in the current role write `Build a process that speeds up PR reviews by 15%`)
 
 ### Error 2: No verifiable evidence (70% of CVs)
@@ -57,6 +57,10 @@ From **43 real software CVs (37 senior)** in the Telescoped audit (**2023–2026
   - **One objective per CV:** `specialty + company type` (e.g., `Backend Engineer · Node.js, AWS`; `Account Executive · SaaS`; `Staff Accountant · Month-End Close`).
   - Maintain a small repertoire of **~3 tailored CV versions** (e.g., Backend, Full Stack, Data/Cloud) and swap quickly per application.
 
+### Also flag: grammatical person (not an audit-rate error)
+- **How to detect:** The professional summary or bullets use third person (`Antony is…`, `He led…`) or explicit `I`/`my`/`me`; or LinkedIn About is in third person or in implied first person (no `I`).
+- **How to fix:** Apply the grammatical-person rule under Structural & profile formatting rules below.
+
 ---
 
 ## 3. Additional core rules (AI, seniority, industry, structure, profile)
@@ -68,7 +72,7 @@ From **43 real software CVs (37 senior)** in the Telescoped audit (**2023–2026
 - **Real-world risk:** A founder/CEO who just raised capital opens your CV, hits Ctrl+F for `Claude`, finds nothing, and moves to the next candidate—even if you use it daily.
 - **Formula:** **tool name + what you did + measurable result** (*herramienta, qué hizo y resultado*), plus **verification/guardrails** (*cómo verificó el resultado*, e.g. code review and mandatory tests) for AI projects and team workflows.
   - Before: *"Uso de herramientas modernas para mejorar la productividad."*
-  - After: *"Introduje Claude Code en el equipo con revisión de código y pruebas obligatorias; migramos 12 servicios de Java 8 a 21 en un trimestre, con un solo rollback."*
+  - After: *"Introduzco Claude Code en el equipo con revisión de código y pruebas obligatorias; migro 12 servicios de Java 8 a 21 en un trimestre, con un solo rollback."* (present tense, current role; no `Yo`)
 - **Match the AI level to the role:** Distinguish between using AI to code, building with AI, and model-level work:
   - **Level 1 (Using AI to code):** Claude / Claude Code, Cursor, Copilot — expected of everyone; show workflow, verification (code review, mandatory tests), and delivery impact.
   - **Level 2 (Building with AI):** RAG, vector databases, MCPs, agentic systems — show architecture and how you verified the AI output (*"Un proyecto con IA, y cómo verificó el resultado"*).
@@ -95,6 +99,12 @@ From **43 real software CVs (37 senior)** in the Telescoped audit (**2023–2026
   - Never upgrade the level to sound closer to a US credential (a technical diploma is not an associate's degree). If the level is unclear (for example, `Licenciatura`), ask once for the program length and whether it came after a bachelor's, then write what is true.
   - Omit high school. If a date is missing or unconfirmed, delete the date and its `·` separator together; never leave `Degree — School ·`.
 - **Verb tense:** Every bullet under the current role (`Present`) is in the present tense, ongoing duties and finished wins alike; roles with an end date are past tense; never mix them inside one role. Change only the verb, and never add a frequency the candidate didn't state. Example: `Trained 4 new QA hires` becomes `Train 4 new QA hires on the release checklist`. LinkedIn Experience follows the same rule.
+- **Grammatical person** `[Generic best practice]`: Write the professional summary and every experience bullet in **implied first person**: drop `I`, `my`, and `me`, start bullets with a strong action verb and no subject, and never use third person (`Antony is a Senior SDET…`, `He led…`).
+  - **Summary example:** `Senior SDET with 10+ years building test automation…` — not `I am a Senior SDET…` and not `Antony is a Senior SDET…`.
+  - **Bullet example:** `Cut flaky tests from 40% to 2% by…`. Tense still follows the rule above (present in the current role, past in ended roles).
+  - **Spanish CVs (*primera persona implícita*):** Use impersonal forms or verbs without a subject (`Lideré…` / `Reduje…` in ended roles; present-tense equivalents such as `Lidero…` / `Reduzco…` in the current role) and never write `Yo`. Never use third person (*tercera persona*: `Antony es…`, `Él lideró…`).
+  - **Exceptions:** LinkedIn About and a portfolio Page About use natural first person with `I` (see About below). LinkedIn Headline and Experience keep this resume style. Cover letters and outreach use normal first person with `I`.
+  - A LinkedIn community article on ATS-friendly summaries gives the same resume-side advice (drop `I`/`me`/`my`, lead with action verbs). Treat it as community advice, not official LinkedIn documentation: https://www.linkedin.com/advice/3/what-best-practices-writing-summary-read-applicant
 - **Availability line (US remote targets only):** When the candidate targets remote work for US employers, add one line under the header contact lines, for example `Open to remote · UTC-6, overlaps US Central/Eastern hours`. Build it from the time zone and hours the candidate gives you (ask if you don't have them) and claim only the overlap that follows from them. Never invent hours, and omit the line for local or non-US targets.
 - **Personal data (US vs. LATAM cultural norms):**
   - **Remove:** photo (causes unconscious discrimination/bias), national ID (*cédula*), age, marital status (*estado civil*), nationality, street address. Including a photo or marital status is a local habit often inherited from family norms or unrelated sectors like automotive sales, **not** used in US tech hiring.
@@ -145,8 +155,10 @@ Every point below is tagged by provenance:
 ### Headline
 - **One clear specialty + core stack** `[Adapted from core rules]`: Use `<Primary Specialty> · <2–4 Core Technologies>` (e.g., `Backend Engineer · Node.js, Python, AWS`; for other families `Account Executive · SaaS · Mid-Market`), mirroring the focused CV title rule.
 - **Avoid multi-role soup and buzzwords** `[Adapted from core rules]`: Drop `Developer | Programmer | Full Stack | Data | Cloud | Ninja Coder`.
+- **Resume style, not first-person prose** `[Generic best practice]`: Keep the Headline in implied first person, like the CV title—no `I`, no third person (`Antony is a Backend Engineer`).
 
 ### About / summary
+- **Write in natural first person with `I`** `[Generic best practice]`: LinkedIn's own Talent Blog (April 2024, tip 13 "Write how you speak") says to use first person in About: `I'm experienced at building impactful L&D programs`, not `Jane Smith is experienced at…`. See [14 LinkedIn Profile Summaries That We Love](https://www.linkedin.com/business/talent/blog/product-tips/linkedin-profile-summaries-that-we-love-and-how-to-boost-your-own). In Spanish, the same: natural first person (`Soy ingeniero backend con…`), not implied first person and not third person. This is the opposite of the CV summary, which drops `I`.
 - **Lead with specialty, domain, and proof—not adjectives** `[Adapted from core rules]`: Replace generic self-descriptions (*"passionate, proactive team player"*) with:
   1. Target specialty and years/scope of production ownership.
   2. Relevant industry/business domains (fintech/banking, healthcare, retail, etc.)—leveraging the ~60% non-tech hiring market.
@@ -157,6 +169,7 @@ Every point below is tagged by provenance:
 ### Experience
 - **Consistent titles, companies, and dates** `[Core rule: alignment check]` + `[Adapted from core rules]`: Match your CV's role timeline so hiring managers see zero red flags. No empty roles or vague freelance one-liners.
 - **Achievement bullets, not duty lists** `[Adapted from core rules]`: Apply **what you did + measurable result** (*qué hizo + resultado medible*), include **seniority signals** (technical decisions with trade-offs, scope, production reliability, mentoring), surface **industry/business context**, and name **AI tools with outcomes**.
+- **Implied first person, same tense as the CV** `[Generic best practice]`: Start each entry with a strong action verb and no subject; drop `I`/`my`/`me` and never use third person. Present tense for the current role, past tense for ended roles.
 - **Embed soft skills in outcomes** `[Adapted from core rules]`: Show leadership/mentoring/collaboration inside role bullets rather than claiming them as traits.
 
 ### Skills

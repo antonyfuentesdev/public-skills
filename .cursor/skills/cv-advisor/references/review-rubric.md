@@ -26,7 +26,7 @@ Mark each item **OK** or **Fix** during the review. Full rules, examples, and cu
 ### Structure (*La estructura*)
 - [ ] **Language & length:** 100% English for US/remote roles (zero Spanglish, no Spanish line under a degree, title, or company; degrees written as their English equivalent); ≤ 2 pages.
 - [ ] **Personal data:** City, timezone, professional email (`[Inferred from sample CV]`), working LinkedIn URL only (no photo, national ID, age, marital status, nationality, street address; phone omitted from US-style whitelist).
-- [ ] **Section order & roles:** Work experience before education (when appropriate for the viewer); 2 role-specific, non-duplicated bullets per role; one consistent date format; every bullet in the current role in the present tense and ended roles in the past tense; no education or certification line with a dangling `·` where a date is missing.
+- [ ] **Section order, roles & person:** Work experience before education (when appropriate for the viewer); 2 role-specific, non-duplicated bullets per role; one consistent date format; every bullet in the current role in the present tense and ended roles in the past tense; summary and bullets in implied first person (no `I`/`my`/`me`, no third person); no education or certification line with a dangling `·` where a date is missing.
 - [ ] **Stack, soft skills & filler:** 10–15 exact-spelled technologies (no Office/OS filler on software CVs, no skill bars `[Generic best practice]`; other families list the role's tools and credentials, Excel included when the role needs it); no standalone soft-skills list; references, high school, old/irrelevant courses, hobbies, and generic objective paragraph (`[Inferred from sample CV]`) removed.
 
 ### Profile (*El perfil*)
@@ -36,7 +36,7 @@ Mark each item **OK** or **Fix** during the review. Full rules, examples, and cu
 
 ### LinkedIn alignment (when LinkedIn is provided)
 - [ ] **Specialty & timeline alignment** `[Core rule]`: Matches the CV's primary specialty and timeline (no red flags on click-through).
-- [ ] **Headline & About** `[Adapted from core rules]`: Focused specialty + core stack; About leads with domain, quantified proof, AI usage, and evidence links.
+- [ ] **Headline & About** `[Adapted from core rules]`: Focused specialty + core stack in resume style (no `I`, no third person); About is natural first person with `I` and leads with domain, quantified proof, AI usage, and evidence links.
 - [ ] **Experience, Skills & Featured** `[Adapted from core rules]`: Quantified achievements with seniority/AI/domain context; exact recruiter spellings with top area skills pinned; verifiable evidence featured.
 
 ### Optional complementary checks (`[Generic best practice]` — see [general-best-practices.md](general-best-practices.md))
@@ -44,7 +44,7 @@ Mark each item **OK** or **Fix** during the review. Full rules, examples, and cu
 - [ ] **LATAM / US-remote positioning** `[Generic best practice]`: for US remote targets, one availability line built from the candidate's own time zone and hours (`Open to remote · UTC-6, overlaps US Central/Eastern hours`); clear English level, US date/number formats (`35.5%`, `10,000`), contractor/EOR clarity when relevant.
 - [ ] **GitHub & portfolio hygiene (engineers)** `[Generic best practice]`: 4–6 relevant pinned repos with scannable READMEs/demos; consistent titles/dates across CV, LinkedIn, and GitHub.
 - [ ] **LinkedIn recruiter-search extras** `[Generic best practice]`: Custom URL, `Open to Work` (recruiters-only if employed), banner, 2–3 specific recommendations, `Connect` as primary button, Contact Info filled.
-- [ ] **Final pre-send QA & ethical AI check** `[Generic best practice]`: Consistent verb tense (present for current role, past for prior roles), all links click-tested, zero fabricated metrics or AI-slop phrasing.
+- [ ] **Final pre-send QA & ethical AI check** `[Generic best practice]`: Consistent verb tense (present for current role, past for prior roles), grammatical person (implied first person on the CV; LinkedIn About with `I`), all links click-tested, zero fabricated metrics or AI-slop phrasing.
 
 ---
 
@@ -84,6 +84,7 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 - **Length & tech bloat:** {Detected / Clear — pages + tech count}
 - **Lack of focus:** {Detected / Clear — current title vs. recommended title}
 - **AI visibility gap:** {Detected / Clear}
+- **Grammatical person** *(not an audit-rate error)*: {OK / Fix — third person or explicit I/my/me on the CV; LinkedIn About not in first person}
 
 ## 4. Structural & Profile Fixes
 ### Structure
@@ -156,6 +157,9 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 {City, Country} · {email} · {linkedin.com/in/handle} · {github.com/handle (engineers; drop if none)}
 {Open to remote · UTC-X, overlaps US ... hours — US remote targets only, from the candidate's own time zone and hours}
 
+## Summary *(optional; only if it carries concrete proof)*
+{Implied first person, no I/my/me, no third person: specialty + domain + quantified proof + AI workflow}
+
 ## Skills
 - **Core:** {Top market-demanded technologies for target role, exact recruiter spelling, up to 10–15 total}
 - **Cloud / DevOps / Testing / AI:** {Defendable tools only}
@@ -163,7 +167,7 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 
 ## Experience
 ### {Role Title} — {Company} ({Industry/Domain}) | {Mon YYYY – Present}
-- {Action verb (present tense in the current role) + what you did + measurable result / business context}
+- {Action verb in implied first person, no subject (present tense in the current role) + what you did + measurable result / business context}
 - {AI tool named + what you did + verification/guardrails + measurable result}
 - {Seniority signal: decision with trade-offs, production ownership, or mentoring}
 
@@ -182,8 +186,8 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 ### Ready-to-paste LinkedIn draft block (`[Generic best practice]`)
 ```markdown
 - **Headline** `[Adapted from core rules]`: `{Primary Specialty} · {2–4 Core Technologies or Segment}`
-- **About** `[Adapted from core rules]`: {3–5 plain sentences: specialty + domain context + 2–3 quantified results + AI tool usage/verification + verifiable evidence link}
-- **Experience** `[Adapted from core rules]`: {Consistent titles/companies/dates matching CV, with achievement bullets}
+- **About** `[Adapted from core rules]`: {3–5 plain sentences in natural first person with I: specialty + domain context + 2–3 quantified results + AI tool usage/verification + verifiable evidence link}
+- **Experience** `[Adapted from core rules]`: {Consistent titles/companies/dates matching CV, with implied-first-person achievement bullets (action verb, no subject, same tense rule as the CV)}
 - **Skills (top pinned, exact spelling)** `[Adapted from core rules]`: {Up to 10–15 defendable skills}
 - **Featured** `[Adapted from core rules]` `[Generic best practice]`: {Pinned GitHub repos, live demo, talk, article, or case study; other families: certifications, awards, work sample, recommendations}
 ```

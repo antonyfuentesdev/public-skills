@@ -1,6 +1,6 @@
 # Role families (`[Generic best practice]`)
 
-The 6-step spine, the no-fabrication rule, and the language, tense, and availability rules in [checklist.md](checklist.md) apply to every candidate. What changes by role family is the proof you ask for, the evidence you point to, and the tools you list. Pick the family in the first turn (from the CV or the target title) and use this file for steps 3–6. Software and IT stay the default track; everything else in the skill is written for it.
+The 6-step spine, the no-fabrication rule, and the language, tense, grammatical-person, and availability rules in [checklist.md](checklist.md) apply to every candidate. What changes by role family is the proof you ask for, the evidence you point to, and the tools you list. Pick the family in the first turn (from the CV or the target title) and use this file for steps 3–6. Software and IT stay the default track; everything else in the skill is written for it.
 
 ---
 

@@ -58,7 +58,7 @@ Every placeholder in [templates/resume-template.html](../templates/resume-templa
 | **Header** | `{linkedin_url}` | Required | Complete LinkedIn URL **without `https://`** (e.g., `linkedin.com/in/handle`); the template prepends `https://` in `href`. |
 | **Header** | `{github_url}` | Optional (engineers) | Recommended verifiable evidence URL **without `https://`** (e.g., `github.com/handle`); drop `OPTIONAL: github_url` if none. |
 | **Header** | `{portfolio_url}` | Optional | Personal site, talks, articles, case study, or (other families) a public work sample URL **without `https://`**; drop `OPTIONAL: portfolio_url` if none. |
-| **Summary** | `{summary}` | Optional | 2-3 concrete lines (specialty, domain, quantified proof, AI workflow). Drop `OPTIONAL: summary` if not needed; never write a generic objective. |
+| **Summary** | `{summary}` | Optional | 2-3 concrete lines in implied first person (no `I`/`my`/`me`, no third person), e.g. `Senior SDET with 10+ years building test automation…`. Specialty, domain, quantified proof, AI workflow. Drop `OPTIONAL: summary` if not needed; never write a generic objective. |
 | **Skills** | `{skill_category}` | Required (repeatable) | Group label (e.g., `Core`, `Cloud & DevOps`, `Testing & AI`; other families `CRM & Sales Tools`, `ERP & Reporting`, `Support Platforms`). |
 | **Skills** | `{skill_list}` | Required (repeatable) | Comma-separated exact recruiter-searchable spellings; keep total to 10-15 defendable technologies across all groups (6-9 is fine for juniors); other families list the role's tools and credentials, with Excel functions named. |
 | **Experience** | `{role_title}` | Required (repeatable) | Full, non-abbreviated job title (e.g., `Senior Backend Engineer`, not `Sr. Eng.`). |
@@ -66,7 +66,7 @@ Every placeholder in [templates/resume-template.html](../templates/resume-templa
 | **Experience** | `{company_context}` | Optional (inside role) | Brief industry/domain label (e.g., `Fintech / Payments`, `Retail E-Commerce`); remove the parenthetical span if redundant. |
 | **Experience** | `{role_dates}` | Required (repeatable) | Consistent US date format across the entire resume (e.g., `Mar 2023 – Present`). |
 | **Experience** | `{role_location}` | Optional (inside role) | E.g., `Remote (US Eastern overlap)` or `San José, Costa Rica`; drop `OPTIONAL: role_location` if omitted. |
-| **Experience** | `{role_bullet}` | Required (repeatable) | 2-5 role-specific bullets per role: **what you did + measurable result**, AI tool + verification + outcome, seniority signals. Present tense for every bullet in the current role (`Present`), past tense for ended roles. |
+| **Experience** | `{role_bullet}` | Required (repeatable) | 2-5 role-specific bullets per role: **what you did + measurable result**, AI tool + verification + outcome, seniority signals. Implied first person: start with an action verb, no subject, no `I`/`my`/`me`, no third person. Present tense for every bullet in the current role (`Present`), past tense for ended roles. |
 | **Earlier Experience** | `{earlier_role_title}` | Optional (repeatable) | Compact 1-line title for roles >10 years old to stay within 2 pages. |
 | **Earlier Experience** | `{earlier_company}` | Optional (repeatable) | Employer name for compact older role. |
 | **Earlier Experience** | `{earlier_role_dates}` | Optional (repeatable) | Year range (e.g., `2016 – 2018`). |
@@ -111,4 +111,5 @@ Once the conversational interview or review is complete and the Candidate Fact S
    - **Zero leftover placeholders:** Confirm `pdftotext output.pdf -` contains zero `{...}` template braces and zero unconfirmed `[brackets]`.
    - **No stray separators or second-language lines:** `pdftotext output.pdf - | grep -nE '^\s*·|·\s*$'` must print nothing (an education entry with no date must not end in `·`), and no degree or title may carry a Spanish line under it.
    - **No invented data:** Cross-check every metric, date, company name, and technology against the verified Fact Sheet.
+   - **Grammatical person:** Summary and bullets are implied first person (no `I`/`my`/`me`, no third person).
    - **Links & visual check:** Confirm LinkedIn/GitHub/portfolio URLs are complete and clickable, file size is well under 2.5 MB, and (when an image renderer like `pdftoppm` is available) inspect the rendered PNG pages for clean margins, alignment, and page balance.

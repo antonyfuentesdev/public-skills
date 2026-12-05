@@ -60,6 +60,7 @@
 - **Redundant multi-role title:** Stacks overlapping terms (`Software Developer`, `Programmer`, `Ninja Coder`).
 - **References & hobbies:** Omit references unless requested; keep CV to 1–2 pages and drop hobbies/references if spilling onto page 3.
 - **Unproven soft skills:** Claiming *"soy un empleado esforzado y confiable"* proves nothing—prove soft skills inside bullets (e.g., *"lideré un equipo de cinco personas para este proyecto..."*).
+- **Grammatical person:** The objective uses explicit first person (`Soy una persona…`, `I am a team player…`) and should be dropped (generic buzzword objective) or, if a short summary is kept, rewritten in implied first person (`Backend Engineer with 6 years building payment and financial reporting systems…`). The current-role bullet `I helped with the migration to the cloud.` should lose `I` and become an implied-first-person achievement in the present tense.
 
 ---
 
@@ -94,16 +95,22 @@ Targeting a **Backend Engineer role at a US bank**:
 
 ## 5. Before/after bullet rewrites (*"Correcciones: las viñetas"*)
 
-Formula: **What you did + measurable result** (*Qué hizo + resultado medible*).
+Formula: **What you did + measurable result** (*Qué hizo + resultado medible*), written in implied first person (action verb, no subject, no `I`/`Yo`, no third person).
 
 ### Example 1: Task-only to what you did + measurable result
 - **Before (ES):** *"Responsable de desarrollar y mantener las aplicaciones web de la empresa."*
   *(EN equivalent: "Responsible for developing and maintaining the company's web applications.")*
-- **After (ES):** *"Construí el proceso de pago que usan más de 200 tiendas (React, Node, AWS) y reduje 35% el tiempo de carga."*
+- **After (ES):** *"Construyo el proceso de pago que usan más de 200 tiendas (React, Node, AWS) y reduzco 35% el tiempo de carga."*
   *(EN equivalent, present tense because this is the current role: "Build the checkout/payment flow used by 200+ stores (React, Node, AWS), cutting load time by 35%.")*
 
 ### Example 2: Unnamed "modern tools" to named AI tool + guardrails + result
 - **Before (ES):** *"Uso de herramientas modernas para mejorar la productividad."*
   *(EN equivalent: "Used modern tools to improve productivity.")*
-- **After (ES):** *"Introduje Claude Code en el equipo con revisión de código y pruebas obligatorias; migramos 12 servicios de Java 8 a 21 en un trimestre, con un solo rollback."*
+- **After (ES):** *"Introduzco Claude Code en el equipo con revisión de código y pruebas obligatorias; migro 12 servicios de Java 8 a 21 en un trimestre, con un solo rollback."*
   *(EN equivalent, present tense because this is the current role: "Introduce Claude Code across the team with mandatory code review and tests, migrating 12 services from Java 8 to 21 in one quarter with a single rollback.")*
+
+### LinkedIn voice (same facts)
+- **Headline (resume style):** `Backend Engineer · Node.js, AWS`
+- **About (natural first person with I):** *"I'm a backend engineer with 6 years in retail payments and financial reporting. I build the checkout flow used by 200+ stores (React, Node, AWS) and cut load time by 35%. I introduced Claude Code across the team with mandatory code review and tests, and migrated 12 services from Java 8 to 21 in one quarter with a single rollback."*
+  *(ES: "Soy ingeniero backend con 6 años en pagos minoristas y reportes financieros. Construyo el proceso de pago que usan más de 200 tiendas (React, Node, AWS) y reduzco 35% el tiempo de carga. Introduje Claude Code en el equipo con revisión de código y pruebas obligatorias, y migré 12 servicios de Java 8 a 21 en un trimestre, con un solo rollback.")*
+- **Experience:** the same implied-first-person bullets as the CV, with the same tense rule.

@@ -33,6 +33,7 @@ These frameworks complement the core bullet formula (*qué hizo + resultado medi
 - **Google's XYZ formula** `[Generic best practice]` *(attributed to former Google SVP of People Operations Laszlo Bock)*: *"Accomplished [X] as measured by [Y], by doing [Z]."* Keeps the impact front and center.
 - **STAR for drafting and interview stories** `[Generic best practice]`: Use **Situation, Task, Action, Result** to flesh out the 3–5 interview achievement stories, then compress Action + Result into 1–2 lines for the CV bullet.
 - **Use strong, concrete verbs** `[Generic best practice]`: Replace weak duty openers (`Responsible for`, `Helped with`, `Worked on`, `Assisted`) with specific verbs: engineering (`Build`, `Design`, `Migrate`, `Reduce`, `Automate`, `Lead`, `Mentor`, `Debug`, `Cut`), sales (`Close`, `Prospect`, `Negotiate`, `Expand`), accounting (`Reconcile`, `Close`, `Audit`, `Forecast`), support (`Resolve`, `Escalate`, `Coach`, `Retain`).
+- **Implied first person, no subject** `[Generic best practice]`: Drop `I`, `my`, and `me` from every CV bullet, and never write third person. Start with the action verb. The full rule, Spanish forms, and sources are in [checklist.md](checklist.md#structural--profile-formatting-rules).
 - **Match the tense to the role** `[Generic best practice]`: Current role in the present tense for every bullet, ended roles in the past tense (the verbs above are shown in the present). Rule and examples live in [checklist.md](checklist.md#structural--profile-formatting-rules).
 - **How to quantify honestly when exact numbers aren't available** `[Generic best practice]`: If you no longer have access to internal dashboards, never fabricate a percentage. Instead use honest, defensible proxies:
   - **Approximate ranges:** *"~200–300 daily active stores"*, *"10+ microservices."*
@@ -81,6 +82,7 @@ These frameworks complement the core bullet formula (*qué hizo + resultado medi
 These complement the core LinkedIn alignment rule and the adapted LinkedIn guide in [checklist.md](checklist.md#5-linkedin-profile-adaptation-guide):
 
 - **Optimize for LinkedIn Recruiter search** `[Generic best practice]`: Recruiters filter by headline keywords, current/past titles, location, and Skills. Include your primary role title and top defendable technologies in your Headline and Skills section without violating the primary-specialty focus.
+- **About uses `I`; Headline and Experience keep resume style** `[Generic best practice]`: Write About in natural first person with `I`, as LinkedIn's Talent Blog recommends (see the About section in [checklist.md](checklist.md#5-linkedin-profile-adaptation-guide)). Keep the Headline and Experience entries in implied first person, like the CV.
 - **Configure `Open to Work` deliberately** `[Generic best practice]`: Use the **"Recruiters only"** setting if you are currently employed and want discreet inbound reach; reserve the public green `#OpenToWork` frame for when you want your broader network to see you are actively searching. Specify target titles and remote work preferences accurately.
 - **Claim a clean custom LinkedIn URL** `[Generic best practice]`: Edit your public profile URL to `linkedin.com/in/firstname-lastname` (removing random trailing numbers) before pasting it into your CV header.
 - **Add a simple, relevant banner image** `[Generic best practice]`: Replace the default gray banner with a clean, minimal graphic (or subtle specialty/stack tagline) that looks polished without visual clutter.
@@ -95,6 +97,7 @@ These complement the core LinkedIn alignment rule and the adapted LinkedIn guide
 ## 8. Cover letters, short application notes & referrals
 
 - **Prefer a short application note when optional** `[Generic best practice]`: Unless a company explicitly requires a formal cover letter, a 3–5 sentence note in the application box or recruiter message outperforms a long generic letter: (1) target role + why this company/domain, (2) 1–2 relevant quantified achievements, (3) core stack + time-zone fit.
+- **Use normal first person** `[Generic best practice]`: Cover letters, application notes, and outreach messages use ordinary first person with `I` (`I led the checkout migration at…`), not implied first person and not third person.
 - **Make referrals effortless to forward** `[Generic best practice]`: When asking a contact for a referral, send the exact job link, a 3-sentence forwardable blurb highlighting your closest matching experience, and your tailored CV—never a vague *"can you refer me?"*
 
 ---
@@ -105,6 +108,7 @@ Run this pass before exporting and submitting any CV `[Generic best practice]`:
 
 - [ ] **Spelling & grammar:** Zero typos in prose or technology names (`JavaScript`, `PostgreSQL`, `TypeScript`, `Kubernetes`). `[Generic best practice]`
 - [ ] **Consistent verb tense:** Every bullet in the current role in the present tense (ongoing duties and finished wins alike); past tense for all completed roles; no mixing inside one role. `[Generic best practice]`
+- [ ] **Grammatical person:** Summary and bullets in implied first person (no `I`/`my`/`me`, no third person). If you are also sending a LinkedIn update, About is in natural first person with `I`. `[Generic best practice]`
 - [ ] **One language, English-only credentials:** No Spanish second line under a degree, title, or company; no `·` left behind where a date was deleted. `[Generic best practice]`
 - [ ] **Consistent dates & formatting:** Identical date format (`Mar 2022 – Nov 2022`), bullet style, spacing, and alignment throughout. `[Generic best practice]`
 - [ ] **Clickable links verified:** Test every link in the exported PDF (LinkedIn, GitHub, email `mailto:`, portfolio, talks, demos). `[Generic best practice]`
