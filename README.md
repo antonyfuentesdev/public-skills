@@ -23,3 +23,14 @@ git clone https://github.com/antonyfuentesdev/public-skills.git
 mkdir -p ~/.cursor/skills
 cp -R public-skills/.cursor/skills/* ~/.cursor/skills/
 ```
+
+## Credits
+
+- **Antony Fuentes**: development, research and implementation of the template. [LinkedIn](https://www.linkedin.com/in/antony-fuentes/)
+- **Andreas Masis**: the tips and tricks from Telescoped LLC that inspired much of the cv-advisor guidance. [LinkedIn](https://www.linkedin.com/in/andreasmaa/)
+
+These skills and the Resume Advisor template are free. If they helped you, please share them on LinkedIn, X, Instagram, Reddit or anywhere else, and tag the people above.
+
+## Feedback
+
+Improvement ideas, requests and advice are welcome at anthonyfuentes@mail.grokbot.com.

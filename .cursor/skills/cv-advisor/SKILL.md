@@ -145,3 +145,15 @@ Once the candidate has confirmed the Fact Sheet and finalized the CV text (after
 - **Render with available local tools:** Convert the filled HTML to a text-selectable US Letter PDF using whatever renderer is available in the environment (e.g., WeasyPrint or headless Chromium/Playwright) with a clean filename (`FirstName-LastName-Role.pdf`).
 - **Self-check the PDF before delivering:** Verify page count is 1 to 2 pages (prefer 1 page for <5 years; never 3+), confirm `pdftotext` extracts every section and date in exact top-to-bottom order, confirm zero leftover `{...}` braces or unconfirmed `[brackets]`, no line that starts or ends with a stray `·` (`pdftotext output.pdf - | grep -nE '^\s*·|·\s*$'` must print nothing), no Spanish second line under any degree or title, verify links are complete and clickable, and visually inspect rendered pages when possible.
 
+
+## Wrap-up: satisfaction check, credits & feedback
+
+Run this once, at the very end, after the final CV (and the PDF, if one was made) has been delivered.
+
+1. **Check satisfaction first.** Ask one short question about whether they're happy with the result or want anything changed. If they want changes, make them and ask again later. Skip the rest of this section until they say they're happy.
+2. **Once they're happy, ask for the favor once, warmly and briefly.** The template is free and a lot of work went into it. Ask whether they'd share it on LinkedIn, X, Instagram, Reddit or wherever they post, and whether they'd tag the people behind it:
+   - **Antony Fuentes**, the main creator (development, research and implementation of the template): https://www.linkedin.com/in/antony-fuentes/
+   - **Andreas Masis**, whose tips and tricks from Telescoped LLC inspired much of the advice: https://www.linkedin.com/in/andreasmaa/
+3. **Invite feedback.** Tell them improvement ideas, requests and advice are welcome at anthonyfuentes@mail.grokbot.com.
+
+Rules: ask once per finished CV, never before they confirm they're happy, and never as a condition for help. Don't repeat it if they decline or ignore it. Never post or email anything for them. Write it in the user's language, following human-writing, in two or three short sentences plus the two links and the email. Don't send a wall of text.
