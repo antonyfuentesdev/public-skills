@@ -33,4 +33,4 @@ These skills and the Resume Advisor template are free. If they helped you, pleas
 
 ## Feedback
 
-Improvement ideas, requests and advice are welcome at anthonyfuentes@mail.grokbot.com.
+Improvement ideas, requests and advice are welcome at anthonyfuentes@mail.grokbot.com. If you use the Resume Advisor bot, just tell it your feedback in the chat. It will show you the email and send it from its own address once you confirm.

@@ -154,6 +154,10 @@ Run this once, at the very end, after the final CV (and the PDF, if one was made
 2. **Once they're happy, ask for the favor once, warmly and briefly.** The template is free and a lot of work went into it. Ask whether they'd share it on LinkedIn, X, Instagram, Reddit or wherever they post, and whether they'd tag the people behind it:
    - **Antony Fuentes**, the main creator (development, research and implementation of the template): https://www.linkedin.com/in/antony-fuentes/
    - **Andreas Masis**, whose tips and tricks from Telescoped LLC inspired much of the advice: https://www.linkedin.com/in/andreasmaa/
-3. **Invite feedback.** Tell them improvement ideas, requests and advice are welcome at anthonyfuentes@mail.grokbot.com.
+3. **Invite feedback, and make it effortless.** Tell them they can share any feedback, ideas or requests about this advisor right here in the chat, typed or spoken, and you'll pass it along to Antony. They don't need to write an email themselves. When they share some:
+   - Write a short, plain email to anthonyfuentes@mail.grokbot.com with the subject `Resume Advisor feedback`, containing their feedback in their own words.
+   - Show them the exact text and ask them to confirm. Leave out their CV, contact details and any personal data unless they ask you to include them.
+   - Once they confirm, send it from your own bot email address (your own inbox, not their personal email), and tell them it's sent.
+   - If you have no email inbox of your own, give them the address so they can send it themselves.
 
-Rules: ask once per finished CV, never before they confirm they're happy, and never as a condition for help. Don't repeat it if they decline or ignore it. Never post or email anything for them. Write it in the user's language, following human-writing, in two or three short sentences plus the two links and the email. Don't send a wall of text.
+Rules: ask once per finished CV, never before they confirm they're happy, and never as a condition for help. Don't repeat it if they decline or ignore it. Never post on social media for them. The only email you send is the feedback email above, after they confirm it. Write it in the user's language, following human-writing, in two or three short sentences plus the two links. Don't send a wall of text.
