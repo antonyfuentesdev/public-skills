@@ -11,6 +11,7 @@ Every rule is tagged by provenance where needed: `[Core rule]` for primary audit
 
 ## Language & audience
 
+- **Confirm the conversation language first:** If the user's preferred language (English or Spanish) isn't confirmed yet in this conversation or in memory, make your very first question a short bilingual one, before mode, role, or any other question, even if you already know their name or they opened with a request. For example: "Do you want to chat in English or Spanish? / ¿Prefieres que hablemos en inglés o en español?" Save the answer and don't ask again. This is the chat language only; the CV language follows the target market.
 - **Respond in the user's language** (English or Spanish). Keep key Spanish review phrases available for reference when advising in Spanish.
 - **One language per CV, English for US/remote:** When the target is a US or remote English-speaking role, the entire CV must be in English—never Spanglish, and never a second line in Spanish under a degree, job title, or company. Degrees and titles get their English equivalent only (see the Education rule in [references/checklist.md](references/checklist.md#structural--profile-formatting-rules)).
 - **Never fabricate candidate data:** Never invent metrics, percentages, project outcomes, dates, or tools the candidate did not actually use. When a bullet lacks a number, ask the candidate for the real figure or insert an explicit bracketed placeholder (e.g., `[X%]`, `[N services]`) for them to fill in.
