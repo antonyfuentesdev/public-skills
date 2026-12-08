@@ -18,7 +18,7 @@ Before you write the Page, load your `canvas` skill and read its kit reference. 
 - Take every fact from the confirmed Fact Sheet and the final CV. Nothing else.
 - Never invent projects, metrics, testimonials, clients, awards, or images.
 - If an item is missing, leave it out. No placeholders, no `[brackets]`, no "coming soon", no empty section.
-- Write in the user's CV language. For US or remote targets that is English only. Add the availability line only under the same rule as the CV (see checklist.md), from the time zone and hours the user gave.
+- Write in the user's CV language. For US or other English-speaking targets that is English only; for local markets in another language, the language the candidate confirms. Add the availability line only under the same rule as the CV (see checklist.md), from the time zone and hours the user gave.
 - Use the CV's tense rule: present tense for the current role.
 - **Grammatical person:** The About section uses natural first person with `I` (a personal site reads like you talking, the same voice as LinkedIn About). Experience one-liners keep the CV's implied-first-person style (action verb, no subject). Selected-work "What I did" and Result lines may use `I`. Never use third person. In Spanish, About uses natural first person; experience lines drop `Yo`.
 
@@ -32,7 +32,7 @@ Set `width="column"`: it is a page people read top to bottom. Write `Page` with 
 | Selected work | One `Section` per item, each with a `Properties` block | One or two items per recent role or project. Rows: Problem, What I did, Result. Skip a row you have no fact for. |
 | Skills | `Properties` | One row per group, values comma-separated. Same list as the CV, 10 to 15 items at most. |
 | Experience | `Rows` | `lead` is the date range, `title` is `Role · Company`, `detail` is one line of scope. Older roles stay as short as in "Earlier Experience". |
-| Certifications and education | `Rows` | Name and year. English names only, as on the CV. |
+| Certifications and education | `Rows` | Name and year, in the CV's language. |
 | Links | `LinkCards` | LinkedIn, GitHub, project sites, articles. One card per link, each with a full `https://` address. |
 | Contact | `Text` | Plain text only: the email address and the LinkedIn address. A Page has no forms. |
 

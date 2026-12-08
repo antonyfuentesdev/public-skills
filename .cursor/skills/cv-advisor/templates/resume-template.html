@@ -254,7 +254,7 @@
         <span>{location}</span>
         <span class="sep">&middot;</span>
         <a href="mailto:{email}">{email}</a>
-        <!-- OPTIONAL: phone (omit by default for US-style headers unless candidate requests it) -->
+        <!-- OPTIONAL: phone (omit by default unless the candidate requests it or an employer portal requires it) -->
         <span class="sep">&middot;</span>
         <span>{phone}</span>
         <!-- END OPTIONAL: phone -->
@@ -333,7 +333,7 @@
 
     <section aria-label="Education">
       <h2>Education</h2>
-      <!-- REPEAT: education (English equivalent of the degree only, no second-language line; omit high school and old/irrelevant courses) -->
+      <!-- REPEAT: education (degree in the CV's language, English equivalent on an English CV; no second-language line; omit high school and old/irrelevant courses) -->
       <article class="entry">
         <p class="compact-row"><span class="entry-primary">{degree} <span class="entry-company">&mdash; {institution}</span></span><!-- OPTIONAL: education_dates (delete the whole block, separator included, when there is no confirmed date) --> <span class="sep">&middot;</span> <span class="compact-date">{education_dates}</span><!-- END OPTIONAL: education_dates --></p>
         <!-- OPTIONAL: education_detail -->
@@ -343,7 +343,7 @@
       <!-- END REPEAT: education -->
     </section>
 
-    <!-- OPTIONAL: certifications (current, role-relevant certifications only, technical or professional, held and written in English) -->
+    <!-- OPTIONAL: certifications (current, role-relevant certifications only, technical or professional, held and written in the CV's language) -->
     <section aria-label="Certifications">
       <h2>Certifications</h2>
       <!-- REPEAT: certification -->

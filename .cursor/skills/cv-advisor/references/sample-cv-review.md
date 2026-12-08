@@ -2,7 +2,7 @@
 
 > **Fictional disclaimer:** *"CV ficticio: la persona, las empresas y los datos son inventados."* Daniel Alejandro Mora Quesada, all companies, schools, and references below are fictional, used as a worked review example.
 
-- **Target persona:** Fictional developer with **6 years of experience** targeting a **backend role at a US bank** (*un puesto de backend en un banco de EE.UU.*). This is a software-track example; other role families follow [role-families.md](role-families.md).
+- **Target persona:** Fictional developer with **6 years of experience** targeting a **backend role at a US bank** (*un puesto de backend en un banco de EE.UU.*). This is a software-track example with a US target, so the US-specific advice below applies to it; other role families follow [role-families.md](role-families.md), and targets outside the US follow the language and conventions of that market as the candidate confirms.
 
 ---
 
@@ -53,7 +53,7 @@
 
 ## 2. Key issues flagged on first pass
 
-- **Photo & excess personal info:** Photo can cause unconscious discrimination/bias; remove cédula, age, marital status, nationality, street address, and phone from US-style headers.
+- **Photo & excess personal info:** Photo can cause unconscious discrimination/bias; remove cédula, age, marital status, nationality, street address, and phone from the default header.
 - **Section order:** Depending on who views the profile (*"dependiendo de quien vea el perfil"*), usually put work experience before education for working engineers.
 - **Empty/vague roles:** `Programador — Consultores Andinos` has zero bullets; `Freelance` only says *"páginas web para varios clientes"* with no specifics.
 - **Spanglish:** Mixes English and Spanish throughout.
@@ -73,7 +73,7 @@
 | **Too many technologies** (*Demasiadas tecnologías*) | 28 items, including `Word` and `Windows` | Only what you can defend (**guideline: 10 to 15**) |
 | **Incomplete roles** (*Puestos incompletos*) | 1 empty role and 4 different date formats (plus duplicated Scrum bullet across two roles) | **2 role-specific, non-duplicated bullets per role** (*2 viñetas propias por puesto*); consistent dates like `"mar 2022"` |
 | **References & filler** (*Referencias y relleno*) | References, high school, old/irrelevant courses | Remove; **maximum 2 pages** |
-| **Personal data** (*Datos personales*) | National ID (*cédula*), age, photo, marital status (phone also omitted from whitelist) | City, timezone, email, and LinkedIn; **entire CV in English** |
+| **Personal data** (*Datos personales*) | National ID (*cédula*), age, photo, marital status (phone also omitted from whitelist) | City, timezone, email, and LinkedIn; **entire CV in English** (US target) |
 | **Degree in Spanish** (*Título en español*) | `Bachillerato en Ingeniería en Computación, Universidad Tecnológica Nacional, 2014–2019` | `Bachelor's in Computer Engineering — Universidad Tecnológica Nacional` with the dates `2014 – 2019`; English equivalent only, no Spanish line underneath; the high-school entry is dropped |
 
 ---

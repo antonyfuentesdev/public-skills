@@ -43,13 +43,14 @@ These frameworks complement the core bullet formula (*qué hizo + resultado medi
 
 ---
 
-## 4. Remote & US-role positioning for LATAM candidates (all role families)
+## 4. Target-market positioning: US remote roles and local markets (all role families)
 
+- **Match the CV to the target market** `[Generic best practice]`: Ask where the job is (the candidate's own country, another country, or remote, and for companies in which country). For local markets, follow that market's language and conventions as the candidate confirms them. The US-specific points below apply when the target is the US or a US-based remote role.
 - **Add an availability line when you target US remote work** `[Generic best practice]`: US remote hiring managers care about real-time collaboration hours. Keep the location line to city and country, and add one separate line under the contact lines, e.g. `Open to remote · UTC-6, overlaps US Central/Eastern hours` or `Open to remote · UTC-5, overlaps US Eastern hours`. Use the time zone and hours the candidate gives you, claim only the overlap that follows from them, and never invent hours. Leave the line out for local or non-US targets.
 - **State English proficiency clearly and honestly** `[Generic best practice]`: Use recognizable labels (`English: Fluent (C1)` or `Professional Working Proficiency`) rather than vague or self-diminishing labels. If your entire CV is in clean English and you interview fluently in English, keep the language line concise and accurate.
-- **Clarify remote engagement / work-authorization model when helpful** `[Generic best practice]`: If applying to US companies from LATAM, be transparent when asked (or in a brief note/header if appropriate) about contractor/B2B or Employer-of-Record (EOR) readiness, and never imply US work authorization you do not hold.
-- **Use US date and number conventions** `[Generic best practice]`: On English CVs for US roles, format dates as `Mar 2022 – Present` (not `03/2022` or `Actualidad`), use a **period for decimals** (`35.5%`, `99.9%`) and a **comma for thousands** (`10,000`), not Spanish `35,5%` / `10.000`.
-- **US personal-data norms** `[Generic best practice]`: Omit photo, national ID, date of birth/age, marital status, and full street address on US CVs (reinforces the core rule in [checklist.md](checklist.md)).
+- **Clarify remote engagement / work-authorization model when helpful** `[Generic best practice]`: If applying from another country to US companies, or to companies in any other country, be transparent when asked (or in a brief note/header if appropriate) about contractor/B2B or Employer-of-Record (EOR) readiness, and never imply work authorization in that country that you do not hold.
+- **Use US date and number conventions** `[Generic best practice]`: On English CVs for US roles (for other markets, use the conventions of that market as the candidate confirms), format dates as `Mar 2022 – Present` (not `03/2022` or `Actualidad`), use a **period for decimals** (`35.5%`, `99.9%`) and a **comma for thousands** (`10,000`), not Spanish `35,5%` / `10.000`.
+- **US personal-data norms** `[Generic best practice]`: Omit photo, national ID, date of birth/age, marital status, and full street address on US CVs (reinforces the core rule in [checklist.md](checklist.md)). For local markets, follow that market's conventions as the candidate confirms them.
 
 ---
 
@@ -109,7 +110,7 @@ Run this pass before exporting and submitting any CV `[Generic best practice]`:
 - [ ] **Spelling & grammar:** Zero typos in prose or technology names (`JavaScript`, `PostgreSQL`, `TypeScript`, `Kubernetes`). `[Generic best practice]`
 - [ ] **Consistent verb tense:** Every bullet in the current role in the present tense (ongoing duties and finished wins alike); past tense for all completed roles; no mixing inside one role. `[Generic best practice]`
 - [ ] **Grammatical person:** Summary and bullets in implied first person (no `I`/`my`/`me`, no third person). If you are also sending a LinkedIn update, About is in natural first person with `I`. `[Generic best practice]`
-- [ ] **One language, English-only credentials:** No Spanish second line under a degree, title, or company; no `·` left behind where a date was deleted. `[Generic best practice]`
+- [ ] **One language, credentials in the CV's language:** No second line in another language under a degree, title, or company; no `·` left behind where a date was deleted. `[Generic best practice]`
 - [ ] **Consistent dates & formatting:** Identical date format (`Mar 2022 – Nov 2022`), bullet style, spacing, and alignment throughout. `[Generic best practice]`
 - [ ] **Clickable links verified:** Test every link in the exported PDF (LinkedIn, GitHub, email `mailto:`, portfolio, talks, demos). `[Generic best practice]`
 - [ ] **File & parseability verified:** Clean filename, opens cleanly on another viewer/device, and passes the plain-text copy-paste check. `[Generic best practice]`

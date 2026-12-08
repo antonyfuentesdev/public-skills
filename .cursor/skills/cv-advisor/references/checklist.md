@@ -93,10 +93,11 @@ From **43 real software CVs (37 senior)** in the Telescoped audit (**2023–2026
 - **Rule:** Never hide domain experience under generic wording. If you worked in finance or retail, spell out the business context (e.g., *"reportes financieros en SQL"*, *"pagos para 200 tiendas"*). For a candidate applying to a US bank, prior financial reporting experience is worth gold (*"vale oro"*).
 
 ### Structural & profile formatting rules
-- **Language:** Entire CV in **English** for US/remote roles. Zero Spanglish, and one language per CV: no second line in Spanish under a degree, job title, company, or certification.
-- **Education (English only):**
-  - Write the degree as its English equivalent in `{degree}` and nothing else in Spanish: `Bachillerato universitario en Ingeniería en Computación` becomes `Bachelor's in Computer Engineering`; `Técnico en Redes` becomes `Technical Diploma in Networking`. Keep the institution's own name (`Universidad de Costa Rica`); it is a proper noun.
-  - Never upgrade the level to sound closer to a US credential (a technical diploma is not an associate's degree). If the level is unclear (for example, `Licenciatura`), ask once for the program length and whether it came after a bachelor's, then write what is true.
+- **Language:** One language per CV: never mix languages (no Spanglish), and no second line in another language under a degree, job title, company, or certification. For US or other English-speaking targets, remote or not, the entire CV is in English. For local markets in another language, write the CV in the language of that market, as the candidate confirms.
+- **Education (in the CV's language):**
+  - On an English CV, write the degree as its English equivalent in `{degree}` and nothing else in Spanish: `Bachillerato universitario en Ingeniería en Computación` becomes `Bachelor's in Computer Engineering`; `Técnico en Redes` becomes `Technical Diploma in Networking`. Keep the institution's own name (`Universidad de Costa Rica`); it is a proper noun.
+  - Never upgrade the level to sound closer to a credential from another country (a technical diploma is not an associate's degree). If the level is unclear (for example, `Licenciatura`), ask once for the program length and whether it came after a bachelor's, then write what is true.
+  - On a CV in another language, write degrees and titles in that language.
   - Omit high school. If a date is missing or unconfirmed, delete the date and its `·` separator together; never leave `Degree — School ·`.
 - **Verb tense:** Every bullet under the current role (`Present`) is in the present tense, ongoing duties and finished wins alike; roles with an end date are past tense; never mix them inside one role. Change only the verb, and never add a frequency the candidate didn't state. Example: `Trained 4 new QA hires` becomes `Train 4 new QA hires on the release checklist`. LinkedIn Experience follows the same rule.
 - **Grammatical person** `[Generic best practice]`: Write the professional summary and every experience bullet in **implied first person**: drop `I`, `my`, and `me`, start bullets with a strong action verb and no subject, and never use third person (`Antony is a Senior SDET…`, `He led…`).
@@ -106,9 +107,9 @@ From **43 real software CVs (37 senior)** in the Telescoped audit (**2023–2026
   - **Exceptions:** LinkedIn About and a portfolio Page About use natural first person with `I` (see About below). LinkedIn Headline and Experience keep this resume style. Cover letters and outreach use normal first person with `I`.
   - A LinkedIn community article on ATS-friendly summaries gives the same resume-side advice (drop `I`/`me`/`my`, lead with action verbs). Treat it as community advice, not official LinkedIn documentation: https://www.linkedin.com/advice/3/what-best-practices-writing-summary-read-applicant
 - **Availability line (US remote targets only):** When the candidate targets remote work for US employers, add one line under the header contact lines, for example `Open to remote · UTC-6, overlaps US Central/Eastern hours`. Build it from the time zone and hours the candidate gives you (ask if you don't have them) and claim only the overlap that follows from them. Never invent hours, and omit the line for local or non-US targets.
-- **Personal data (US vs. LATAM cultural norms):**
-  - **Remove:** photo (causes unconscious discrimination/bias), national ID (*cédula*), age, marital status (*estado civil*), nationality, street address. Including a photo or marital status is a local habit often inherited from family norms or unrelated sectors like automotive sales, **not** used in US tech hiring.
-  - **Keep:** City, timezone (*zona horaria*), email (`[Inferred from sample CV]` use a professional email, not `el.crack.dev99@example.com`), LinkedIn URL, and verifiable evidence links (GitHub/portfolio for engineers; for other families, a portfolio or case-study link only if one exists). Note: US-style header whitelists also omit phone numbers.
+- **Personal data:**
+  - **Remove:** photo (causes unconscious discrimination/bias), national ID (*cédula*), age, marital status (*estado civil*), nationality, street address. Including a photo or marital status is a local habit often inherited from family norms or unrelated sectors like automotive sales, **not** used in US hiring. If a local market expects something on this list (a photo, for example), ask the candidate and follow what they confirm.
+  - **Keep:** City, timezone (*zona horaria*), email (`[Inferred from sample CV]` use a professional email, not `el.crack.dev99@example.com`), LinkedIn URL, and verifiable evidence links (GitHub/portfolio for engineers; for other families, a portfolio or case-study link only if one exists). Note: the default header also omits phone numbers, unless the candidate asks for one or an employer portal requires it.
 - **Section order:** Usually put **Work Experience before Education** for working engineers, depending on who views the profile (*"dependiendo de quien vea el perfil"*, because experience is sometimes more important).
 - **Soft skills:** Never put a standalone list (*Liderazgo, puntualidad, trabajo en equipo...*). Credibility test: claiming *"soy un empleado esforzado y confiable"* proves nothing to a reader—prove soft skills inside experience bullets (e.g., *"Guié a 2 desarrolladores nuevos"*, *"Lideré un equipo de 5 personas..."*).
 - **Complete roles & consistent dates:**
@@ -135,7 +136,7 @@ Pre-application checklist (*"Qué preparar antes de aplicar"*):
 ### How to prepare (*Cómo prepararse*)
 Because the CV is capped at 2 pages, hiring managers use interviews to probe depth beyond the resume:
 1. **3 to 5 achievement stories with numbers** (*3 a 5 historias de logros con números*).
-2. **System design and interviews in English** (*Diseño de sistemas y entrevistas en inglés*) — system design questions are now standard/basic in interviews, and US roles interview in English.
+2. **System design and interviews in English** (*Diseño de sistemas y entrevistas en inglés*) — system design questions are now standard/basic in interviews, and US and other English-speaking roles interview in English.
 3. **Explain the business behind every project** (*Explicar el negocio detrás de cada proyecto*) — aligns with the rising **Product Engineer** profile: know *why* you built it, how the business works, and how to defend the product.
 
 ---
@@ -178,7 +179,7 @@ Every point below is tagged by provenance:
 
 ### Featured / evidence & profile basics
 - **Featured section for verifiable evidence** `[Adapted from core rules]`: Pin your GitHub, 2–3 week side project, conference/meetup talks, technical articles, or written case studies. Other families: pin certifications, awards or rankings, a published case study or work sample, and ask for 2–3 recommendations.
-- **Language** `[Adapted from core rules]`: Write the profile in **English** if targeting US/remote roles (or maintain an English primary profile via LinkedIn's multi-language feature `[Generic best practice]`).
+- **Language** `[Adapted from core rules]`: Write the profile in **English** if targeting US or other English-speaking roles, remote or not (or maintain an English primary profile via LinkedIn's multi-language feature `[Generic best practice]`). For local markets in another language, use that language, as the candidate confirms.
 - **Location & timezone** `[Adapted from core rules]`: Show city/country (and timezone compatibility for US remote roles if helpful).
 - **Profile photo** `[Generic best practice]`: Unlike US CVs—where photos are omitted to prevent bias (`[Core rule]`)—LinkedIn profiles normally include a clear, professional headshot.
 - **Recruiter search & profile polish** `[Generic best practice]`: For additional LinkedIn optimizations (recruiter search visibility, `Open to Work` recruiter-only setting, custom URL, banner, recommendations, activity, Creator Mode / `Connect` vs. `Follow` caveat, and Contact Info), see Section 7 of [general-best-practices.md](general-best-practices.md).

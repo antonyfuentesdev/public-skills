@@ -24,8 +24,8 @@ Rate each item from the canonical 6-step checklist in [SKILL.md](../SKILL.md#the
 Mark each item **OK** or **Fix** during the review. Full rules, examples, and cultural norms live in [checklist.md](checklist.md#structural--profile-formatting-rules) and [checklist.md](checklist.md#5-linkedin-profile-adaptation-guide).
 
 ### Structure (*La estructura*)
-- [ ] **Language & length:** 100% English for US/remote roles (zero Spanglish, no Spanish line under a degree, title, or company; degrees written as their English equivalent); ≤ 2 pages.
-- [ ] **Personal data:** City, timezone, professional email (`[Inferred from sample CV]`), working LinkedIn URL only (no photo, national ID, age, marital status, nationality, street address; phone omitted from US-style whitelist).
+- [ ] **Language & length:** One language per CV (no Spanglish, no second line in another language under a degree, title, or company). 100% English for US or other English-speaking targets, with degrees written as their English equivalent; for local markets in another language, the language the candidate confirms. ≤ 2 pages.
+- [ ] **Personal data:** City, timezone, professional email (`[Inferred from sample CV]`), working LinkedIn URL only (no photo, national ID, age, marital status, nationality, street address; phone omitted by default unless the candidate asks for it or a portal requires it).
 - [ ] **Section order, roles & person:** Work experience before education (when appropriate for the viewer); 2 role-specific, non-duplicated bullets per role; one consistent date format; every bullet in the current role in the present tense and ended roles in the past tense; summary and bullets in implied first person (no `I`/`my`/`me`, no third person); no education or certification line with a dangling `·` where a date is missing.
 - [ ] **Stack, soft skills & filler:** 10–15 exact-spelled technologies (no Office/OS filler on software CVs, no skill bars `[Generic best practice]`; other families list the role's tools and credentials, Excel included when the role needs it); no standalone soft-skills list; references, high school, old/irrelevant courses, hobbies, and generic objective paragraph (`[Inferred from sample CV]`) removed.
 
@@ -41,7 +41,7 @@ Mark each item **OK** or **Fix** during the review. Full rules, examples, and cu
 
 ### Optional complementary checks (`[Generic best practice]` — see [general-best-practices.md](general-best-practices.md))
 - [ ] **ATS & parseability** `[Generic best practice]`: Single column, standard headings, no tables/graphics/text-in-images, text-selectable PDF, clean filename, passes plain-text copy-paste check.
-- [ ] **LATAM / US-remote positioning** `[Generic best practice]`: for US remote targets, one availability line built from the candidate's own time zone and hours (`Open to remote · UTC-6, overlaps US Central/Eastern hours`); clear English level, US date/number formats (`35.5%`, `10,000`), contractor/EOR clarity when relevant.
+- [ ] **Target-market positioning** `[Generic best practice]`: for US remote targets, one availability line built from the candidate's own time zone and hours (`Open to remote · UTC-6, overlaps US Central/Eastern hours`); clear English level, US date/number formats (`35.5%`, `10,000`), contractor/EOR clarity when relevant; for local markets, that market's language and conventions as the candidate confirms.
 - [ ] **GitHub & portfolio hygiene (engineers)** `[Generic best practice]`: 4–6 relevant pinned repos with scannable READMEs/demos; consistent titles/dates across CV, LinkedIn, and GitHub.
 - [ ] **LinkedIn recruiter-search extras** `[Generic best practice]`: Custom URL, `Open to Work` (recruiters-only if employed), banner, 2–3 specific recommendations, `Connect` as primary button, Contact Info filled.
 - [ ] **Final pre-send QA & ethical AI check** `[Generic best practice]`: Consistent verb tense (present for current role, past for prior roles), grammatical person (implied first person on the CV; LinkedIn About with `I`), all links click-tested, zero fabricated metrics or AI-slop phrasing.
@@ -70,7 +70,7 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 
 ## 2. Market-Fit Calibration
 *(Cite at most 1 profile-relevant statistic from market-data.md on the first reply; do not dump multiple market rates.)*
-- **Specialty & demand:** {How target role aligns with US market demand—backend vs. frontend, Data/DevOps/Architecture, Product Engineer angle.}
+- **Specialty & demand:** {How target role aligns with US market demand (when the target is the US or a US-based remote role)—backend vs. frontend, Data/DevOps/Architecture, Product Engineer angle. For other markets, no statistic: calibrate on the target postings.}
 - **Top-skill alignment:** {Comparison against JobGlance top-4 skills for this area; highlight gaps or buried strengths.}
 - **Company-type fit:** {Tailoring for startup vs. IT consultancy vs. large enterprise vs. older company.}
 - **Industry leverage:** {Domain experience to highlight for non-software/non-consultancy employers.}
@@ -112,7 +112,7 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 
 ## 7. Pre-Application & Interview Readiness
 - **Ready / Missing:** {Verifiable evidence (or 2–3 week side project if work code is private), AI project + how output was verified, tailored CV versions (~3), aligned LinkedIn.}
-- **Interview prep focus:** {3–5 quantified achievement stories, system design in English, explaining the business behind every project.}
+- **Interview prep focus:** {3–5 quantified achievement stories, system design (interviews in English for US and other English-speaking roles), explaining the business behind every project.}
 
 ## 8. Prioritized Action Plan (Top 3–5 Moves)
 1. {Highest-impact fix}
@@ -120,7 +120,7 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 3. {Third-highest-impact fix}
 
 ## 9. Optional Complementary Notes (`[Generic best practice]`)
-*(Include only items relevant to this candidate—ATS/parseability, LATAM time-zone/format positioning, non-linear career framing, GitHub README hygiene, LinkedIn recruiter-search extras, short application note/referral tips, or final pre-send QA. Keep every item labeled `[Generic best practice]`.)*
+*(Include only items relevant to this candidate—ATS/parseability, target-market positioning (US-remote availability line, local-market conventions), non-linear career framing, GitHub README hygiene, LinkedIn recruiter-search extras, short application note/referral tips, or final pre-send QA. Keep every item labeled `[Generic best practice]`.)*
 - {Optional item} `[Generic best practice]`
 
 ## 10. Optional Elicitation Next Steps / Before-vs.-After Score (Mode B) (`[Elicitation technique]` `[Generic best practice]`)
@@ -149,7 +149,7 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 | 6 | Seniority / ownership signals | {Status} | {Status} | {Change} |
 ```
 
-### ATS-friendly English CV draft skeleton (`[Generic best practice]`)
+### ATS-friendly CV draft skeleton (`[Generic best practice]`)
 *(Single-column, plain text/Markdown ready to paste into Docs/Word/LaTeX. For juniors with no formal engineering roles, place `Projects` above `Experience` and keep to 1 page.)*
 ```markdown
 # {Full Name}
@@ -179,7 +179,7 @@ Fill in this template for every full one-shot CV review (omit the LinkedIn secti
 - {Problem solved, architecture/stack, tests/AI verification, and observable/quantified proof}
 
 ## Education & Languages
-- **{Degree / Bootcamp, English equivalent only}** — {Institution} | {YYYY – YYYY, or omit the date and the separator}
+- **{Degree / Bootcamp, in the CV's language: English equivalent on an English CV}** — {Institution} | {YYYY – YYYY, or omit the date and the separator}
 - **Languages:** {Spanish (Native) · English (Level)}
 ```
 

@@ -2,7 +2,7 @@
 
 Verified statistics, sources, sample sizes, dates, and hiring-market context for US software engineering roles and the 43-CV audit.
 
-> **Scope:** Software engineering only. This skill has no verified market data for sales, accounting and finance, customer support, or other role families. Never apply these numbers to them; tell the user once that no verified data exists for their field and advise from the target posting and general best practices.
+> **Scope:** US software engineering roles only. Use these figures when the target is the US or a US-based remote role; for software roles aimed at another market, say once that the verified data is for the US market and calibrate on the target postings with no statistics. This skill has no verified market data for sales, accounting and finance, customer support, or other role families. Never apply these numbers to them; tell the user once that no verified data exists for their field and advise from the target posting and general best practices.
 
 ---
 
@@ -30,7 +30,7 @@ Verified statistics, sources, sample sizes, dates, and hiring-market context for
 
 **Market context:**
 - The market is changing: some companies have closed and salary levels have shifted.
-- All market data here is for the **US market** (where remote LATAM engineers compete for US placements).
+- All market data here is for the **US market**.
 - Comparing today to Feb 2020 shows a real ~19–20% drop; comparing to the 2022 peak explains why the shift feels so drastic to developers.
 
 ---

@@ -26,7 +26,7 @@ A structured, consent-based interviewing playbook for AI agents helping candidat
 | **Quantification Probes** | `[Elicitation technique — Quantification Probing]` | Bullet has a clear action but zero numbers. | Funnel gently: exact metric, then honest range, then scale/volume, then frequency/time saved, then concrete before/after state (or engineering project metrics for juniors without production users). |
 | **Active Listening, Silence / Wait Time & Minimal Encouragers** | `[Elicitation technique — Active Listening & Minimal Encouragers]` | Candidate finishes a short answer that hints at deeper substance. | Use brief encouragers (*"Tell me more about that"*, *"What else?"*, *"Keep going"*) and wait time (especially in voice mode)—high-signal details often arrive on the second thought. |
 | **Peer- & Manager-Perspective Questions** | `[Elicitation technique — Perspective-Taking, Fisher & Geiselman]` | Candidate struggles to describe strengths or seniority due to modesty. | Ask *"If I asked your former manager or teammates what you were the go-to person for, what would they say?"* |
-| **Psychological Safety & LATAM Cultural Framing** | `[Elicitation technique — Psychological Safety & Cultural Framing]` | Countering cultural modesty, *"we"* defaults, or impostor syndrome (common among LATAM engineers applying to US roles). | Normalize stating individual ownership (*"I"*) in conversation as factual clarity for US hiring managers—not bragging. The written CV still uses implied first person and drops the word `I`. Ask consent before probing sensitive topics (career gaps, layoffs, production mistakes). |
+| **Psychological Safety & Cultural Framing** | `[Elicitation technique — Psychological Safety & Cultural Framing]` | Countering modesty, *"we"* defaults, or impostor syndrome. | Normalize stating individual ownership (*"I"*) in conversation as factual clarity for hiring managers, not bragging. The written CV still uses implied first person and drops the word `I`. Ask consent before probing sensitive topics (career gaps, layoffs, production mistakes). |
 
 ---
 
@@ -35,7 +35,7 @@ A structured, consent-based interviewing playbook for AI agents helping candidat
 Follow these rules in every interview turn:
 
 - **Ask 1–2 questions per turn maximum** `[Generic best practice]`: Never send a wall of 6–10 questions (applies across every mode, including one-shot critique). One sharp open question (or one question + one compact recognition checklist) keeps momentum high and answers rich. In Mode B, open Turn 1 with a **compact baseline** (6-step scorecard + top 3 gaps + at most 1 relevant market stat + psychological-safety framing + first 1–2 questions)—never dump 5–8 rubric questions or a dense multi-stat paragraph at once. Never re-ask questions the candidate already answered; advance to the next uncovered gap.
-- **Match Spanish dialect and register** `[Generic best practice]`: Default Spanish interviews to **neutral LATAM *tú*** (widely natural across Colombia, Mexico, Peru, Chile, etc.). Mirror *vos* (Costa Rica / Rioplatense) or *usted* only when the candidate uses it first.
+- **Match Spanish dialect and register** `[Generic best practice]`: Default Spanish interviews to **neutral *tú*** (widely natural across Colombia, Mexico, Peru, Chile, and other Spanish-speaking countries). Mirror *vos* (Costa Rica / Rioplatense) or *usted* only when the candidate uses it first.
 - **Adapt to the candidate's seniority and answers** `[Generic best practice]`:
   - *Senior / 10–15+ year engineers:* Focus on the last 7–10 years in depth. Summarize roles older than ~10 years in a compact `"Earlier Experience"` list (title, company, dates, 0–1 line) as an explicit nuance under the max-2-page and 2-bullets-per-role core rules. Apply the 10–15 technology ceiling to the `Skills` section (prioritizing JobGlance top-4 + target posting stack); historical tools may still appear inside older role bullets.
   - *Juniors / bootcamp grads:* Keep the CV to **1 page** (nuance under the max-2-page ceiling). Focus deeply on 2–3 capstone/side projects, internships, open-source contributions, solo AI verification workflows, and prior non-tech domain experience (e.g., fintech customer support: ticket volume, bug escalation, domain fluency). Do **not** pad the `Skills` section to reach 10 if the candidate truthfully defends 6–9 technologies.
@@ -66,13 +66,13 @@ Follow these rules in every interview turn:
 
 ## 3. Phase-by-phase question bank (English & Spanish) (`[Elicitation technique]`)
 
-Pick 1–2 questions per phase based on what is missing—never run every question robotically. Spanish prompts default to **neutral LATAM *tú***; switch to *vos* or *usted* if the user uses it first `[Generic best practice]`.
+Pick 1–2 questions per phase based on what is missing—never run every question robotically. Spanish prompts default to **neutral *tú***; switch to *vos* or *usted* if the user uses it first `[Generic best practice]`.
 
 ### Phase 1: Rapport, consent & target goal
 `[Elicitation technique — Psychological Safety & Cultural Framing]` `[Elicitation technique — Motivational Interviewing OARS, Miller & Rollnick]`
 
-- **EN:** *"Before we start: in US hiring, naming what you personally did isn't bragging—it's how hiring managers tell your work from the team's. In this conversation, say 'I built' or 'I led' so we capture what you owned; on the CV itself we'll write that in implied first person ('Built…', 'Led…'), without 'I'. I'll ask 1–2 questions at a time, and if we ever hit something private or a gap you'd rather skip, just say so. What kind of role and company are you aiming for next?"*
-- **ES:** *"Antes de empezar: en contrataciones de EE.UU., nombrar lo que hiciste tú no es presumir, es claridad para que el hiring manager sepa qué estuvo a tu cargo. En esta conversación puedes decir 'yo construí' o 'yo lideré'; en el CV lo escribimos en primera persona implícita, sin 'yo': 'Construí…', 'Lideré…' (o en presente si el puesto es el actual). Te haré 1 o 2 preguntas por turno, y si algo es confidencial o prefieres saltarlo, me avisas. ¿A qué tipo de puesto y empresa estás apuntando?"*
+- **EN:** *"Before we start: naming what you personally did isn't bragging, it's how hiring managers tell your work from the team's. In this conversation, say 'I built' or 'I led' so we capture what you owned; on the CV itself we'll write that in implied first person ('Built…', 'Led…'), without 'I'. I'll ask 1–2 questions at a time, and if we ever hit something private or a gap you'd rather skip, just say so. What kind of role and company are you aiming for next?"*
+- **ES:** *"Antes de empezar: nombrar lo que hiciste tú no es presumir, es claridad para que el hiring manager sepa qué estuvo a tu cargo. En esta conversación puedes decir 'yo construí' o 'yo lideré'; en el CV lo escribimos en primera persona implícita, sin 'yo': 'Construí…', 'Lideré…' (o en presente si el puesto es el actual). Te haré 1 o 2 preguntas por turno, y si algo es confidencial o prefieres saltarlo, me avisas. ¿A qué tipo de puesto y empresa estás apuntando?"*
 - **EN (target calibration):** *"If you had to pick one primary title for this CV—like Backend Engineer, Full Stack, Data, or DevOps—which one fits the roles you want most?"*
 - **ES (target calibration):** *"Si tuvieras que elegir un solo título principal para este CV —como Backend Engineer, Full Stack, Datos o DevOps—, ¿cuál encaja mejor con los puestos que más te interesan?"*
 
@@ -174,7 +174,7 @@ Present **only 1–2 relevant categories at a time** (never dump all 13 at once)
     - *Level 2 (building with AI):* RAG, vector databases (pgvector, Pinecone, Qdrant), MCPs, tool-calling / agentic workflows, evals, prompt guardrails.
 11. **Methodologies & Architecture:** REST API design, microservices, modular monolith, event-driven architecture, domain-driven design, caching strategies, Scrum/Kanban, RFCs/ADRs.
 12. **Domains / Industries (62% non-software/non-consultancy market):** Banking / fintech / payments, insurance, healthcare / pharma, retail / e-commerce, logistics / supply chain, manufacturing / hardware, education / edtech, defense / government, telecom, energy.
-13. **Soft-Skill Evidence Triggers (prove in bullets, never as a list):** Onboarding/mentoring juniors, leading architecture RFCs, running incident postmortems, pairing across time zones with US teams, demoing to customers/stakeholders, resolving cross-team dependencies.
+13. **Soft-Skill Evidence Triggers (prove in bullets, never as a list):** Onboarding/mentoring juniors, leading architecture RFCs, running incident postmortems, pairing across time zones with distributed teams, demoing to customers/stakeholders, resolving cross-team dependencies.
 
 ---
 
@@ -197,7 +197,7 @@ Use the same pacing as Section 4 (1–2 categories at a time). Ask for real numb
 
 ## 5. Running Fact-Sheet template (`[Generic best practice]`)
 
-Maintain this structured record in the **user's conversation language** during the interview (pre-populating from the existing CV in Mode B), then use it as the single source of truth for BOTH the English CV and LinkedIn profile:
+Maintain this structured record in the **user's conversation language** during the interview (pre-populating from the existing CV in Mode B), then use it as the single source of truth for BOTH the CV and the LinkedIn profile:
 
 ```markdown
 # Candidate Fact Sheet (Interview Notes)
@@ -205,7 +205,8 @@ Maintain this structured record in the **user's conversation language** during t
 ## 1. Target & Positioning
 - **Name:**
 - **Role family:** (Software/IT · Sales · Accounting & finance · Customer support · Other)
-- **Location & Timezone:** (city, country · UTC offset the candidate gives · hours they can overlap with US teams, confirmed by them; used for the availability line only when the target is US remote)
+- **Target market:** (own country · another country · remote, and for companies in which country · CV language the candidate confirms)
+- **Location & Timezone:** (city, country · UTC offset the candidate gives · hours they can overlap with teams in the target market, confirmed by them; the availability line itself is for US remote targets only)
 - **Contact:** Email · LinkedIn URL · GitHub (engineers) / Portfolio / Site
 - **English Level:** (e.g., B1 / B2 / C1 Fluent; interview readiness note)
 - **Target Primary Specialty:** (One title, e.g., Backend Engineer · Node.js, AWS)
@@ -235,7 +236,7 @@ Maintain this structured record in the **user's conversation language** during t
 - **{Title} — {Company} ({Domain}) | {Mon YYYY – Mon YYYY}:** {Domain fluency, customer/ticket scale, bug escalation or ops impact}
 
 ## 5. Education & Relevant Certifications
-- **{Degree / Bootcamp, English equivalent only} — {Institution} | {YYYY–YYYY, or no date}** *(omit high school and old/irrelevant courses; no Spanish line; if the degree level is unclear, ask once and never upgrade it)*
+- **{Degree / Bootcamp, in the CV's language: English equivalent on an English CV} — {Institution} | {YYYY–YYYY, or no date}** *(omit high school and old/irrelevant courses; no second line in another language; if the degree level is unclear, ask once and never upgrade it)*
 
 ## 6. Verified Defendable Stack (Skills Section Target: up to 10–15; 6–9 fine for juniors)
 - **Primary (top of CV, aligned with JobGlance + target JD):**
@@ -259,7 +260,7 @@ Maintain this structured record in the **user's conversation language** during t
 
 ## 6. Example short dialogue: surfacing forgotten experience (`[Generic best practice]`)
 
-Scenario: Mode B (polishing an existing CV) with a 15-year LATAM backend engineer whose draft says *"Maintained legacy Java services for a retail company."*
+Scenario: Mode B (polishing an existing CV) with a 15-year backend engineer whose draft says *"Maintained legacy Java services for a retail company."*
 
 - **Agent** *(OARS reflection + Cognitive Interview context reinstatement)*:
   *"You've been keeping core retail services running for four years—that usually means a lot more than routine maintenance. Picture your busiest quarter there, like Black Friday or a big release: what was the system actually handling, and what kept breaking before you touched it?"*

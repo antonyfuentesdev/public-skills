@@ -34,7 +34,7 @@ Every formatting decision in `resume-template.html` is grounded in published eye
 
 When general resume advice conflicts with `cv-advisor` rules in [checklist.md](checklist.md) and [general-best-practices.md](general-best-practices.md), **follow the skill**:
 
-1. **Phone number in header:** Indeed, Virginia Tech, and Workday examples include a phone number. **Skill rule wins (`[Core rule]`):** US-style LATAM remote headers omit phone numbers (keep city and country, the availability line for US remote targets, professional email, LinkedIn URL, and verifiable evidence links). `{phone}` exists in the template as an `OPTIONAL` block only when the candidate explicitly wants it or an employer portal requires it; drop it by default.
+1. **Phone number in header:** Indeed, Virginia Tech, and Workday examples include a phone number. **Skill rule wins (`[Core rule]`):** The default header omits phone numbers (keep city and country, the availability line for US remote targets, professional email, LinkedIn URL, and verifiable evidence links). `{phone}` exists in the template as an `OPTIONAL` block only when the candidate explicitly wants it or an employer portal requires it; drop it by default.
 2. **Top summary / objective:** Ladders (2018) notes that top-performing resumes often include a brief overview at the top of page 1. **Skill rule wins (`[Inferred from sample CV]`):** Never include a generic buzzword objective paragraph. `{summary}` is `OPTIONAL`: keep it only when it delivers 2 to 3 concrete lines of specialty, business domain, quantified proof, and AI workflow; otherwise delete the section.
 3. **1 page vs. 2 pages for juniors:** ResumeGo's 2018 simulation favored 2 pages even for entry-level roles (1.4x, confounded by 2x word count). **Skill rule wins:** Hard ceiling of **max 2 pages** (`[Core rule]`), and prefer **1 page** for candidates under ~5 years of experience (`[Generic best practice]`) rather than padding thin content.
 4. **Section order (`Experience` vs. `Education`):** Student originals of Harvard MCS and Jake's Resume place `Education` first. **Skill rule wins (`[Core rule]` + `[Generic best practice]`):** Place `Skills` and `Experience` before `Education` for working professionals; move `Projects` (and `Education` if recent) above `Experience` only for juniors/career changers without formal engineering roles.
@@ -64,7 +64,7 @@ Every placeholder in [templates/resume-template.html](../templates/resume-templa
 | **Experience** | `{role_title}` | Required (repeatable) | Full, non-abbreviated job title (e.g., `Senior Backend Engineer`, not `Sr. Eng.`). |
 | **Experience** | `{company}` | Required (repeatable) | Employer name. |
 | **Experience** | `{company_context}` | Optional (inside role) | Brief industry/domain label (e.g., `Fintech / Payments`, `Retail E-Commerce`); remove the parenthetical span if redundant. |
-| **Experience** | `{role_dates}` | Required (repeatable) | Consistent US date format across the entire resume (e.g., `Mar 2023 – Present`). |
+| **Experience** | `{role_dates}` | Required (repeatable) | One consistent date format across the entire resume (e.g., `Mar 2023 – Present` on English CVs for US roles; other markets follow their own conventions as the candidate confirms). |
 | **Experience** | `{role_location}` | Optional (inside role) | E.g., `Remote (US Eastern overlap)` or `San José, Costa Rica`; drop `OPTIONAL: role_location` if omitted. |
 | **Experience** | `{role_bullet}` | Required (repeatable) | 2-5 role-specific bullets per role: **what you did + measurable result**, AI tool + verification + outcome, seniority signals. Implied first person: start with an action verb, no subject, no `I`/`my`/`me`, no third person. Present tense for every bullet in the current role (`Present`), past tense for ended roles. |
 | **Earlier Experience** | `{earlier_role_title}` | Optional (repeatable) | Compact 1-line title for roles >10 years old to stay within 2 pages. |
@@ -75,11 +75,11 @@ Every placeholder in [templates/resume-template.html](../templates/resume-templa
 | **Projects** | `{project_dates}` | Optional (repeatable) | Year or month/year (e.g., `2026`). |
 | **Projects** | `{project_url}` | Optional (inside project) | Live demo or GitHub repo URL **without `https://`**; drop `OPTIONAL: project_url` if none. |
 | **Projects** | `{project_bullet}` | Optional (repeatable) | Problem solved, architecture/tests/AI verification, observable proof. |
-| **Education** | `{degree}` | Required (repeatable) | University degree or bootcamp in its English equivalent only (`Bachelor's in Computer Engineering`); no Spanish line, no upgraded level; omit high school. |
+| **Education** | `{degree}` | Required (repeatable) | University degree or bootcamp in the CV's language: its English equivalent on an English CV (`Bachelor's in Computer Engineering`); no second line in another language, no upgraded level; omit high school. |
 | **Education** | `{institution}` | Required (repeatable) | University or institution name. |
 | **Education** | `{education_dates}` | Optional (inside education) | Year range (e.g., `2013 – 2017`). If there is no confirmed date, drop `OPTIONAL: education_dates`: the `·` separator is inside that block and goes with it. |
 | **Education** | `{education_detail}` | Optional (inside education) | Honors, relevant concentration, or strong recent GPA; drop `OPTIONAL: education_detail` if unused. |
-| **Certifications** | `{certification_name}` | Optional (repeatable) | Current, role-relevant certification only (technical, or professional such as CPA, CMA, Salesforce), held and in English (omit old/irrelevant courses). |
+| **Certifications** | `{certification_name}` | Optional (repeatable) | Current, role-relevant certification only (technical, or professional such as CPA, CMA, Salesforce), held and in the CV's language (omit old/irrelevant courses). |
 | **Certifications** | `{certification_issuer}` | Optional (repeatable) | Issuing organization (e.g., `Amazon Web Services`). |
 | **Certifications** | `{certification_year}` | Optional (inside certification) | Year earned (e.g., `2025`). If unknown, drop `OPTIONAL: certification_year` with its `·` separator. |
 | **Languages** | `{languages}` | Optional | Concise language line (e.g., `Spanish (Native) · English (Fluent, C1)`). Drop `OPTIONAL: languages` if unused. |
@@ -109,7 +109,7 @@ Once the conversational interview or review is complete and the Candidate Fact S
    - **Page count (`pdfinfo`):** Must be **1 to 2 pages** (prefer 1 page for <5 years; never 3+ pages, and avoid a stray 2-3 line spill onto page 2).
    - **Plain-text reading order (`pdftotext output.pdf -`):** Verify every section, role, date, and bullet reads top-to-bottom in the exact intended order with selectable text and zero garbled characters.
    - **Zero leftover placeholders:** Confirm `pdftotext output.pdf -` contains zero `{...}` template braces and zero unconfirmed `[brackets]`.
-   - **No stray separators or second-language lines:** `pdftotext output.pdf - | grep -nE '^\s*·|·\s*$'` must print nothing (an education entry with no date must not end in `·`), and no degree or title may carry a Spanish line under it.
+   - **No stray separators or second-language lines:** `pdftotext output.pdf - | grep -nE '^\s*·|·\s*$'` must print nothing (an education entry with no date must not end in `·`), and no degree or title may carry a second line in another language under it.
    - **No invented data:** Cross-check every metric, date, company name, and technology against the verified Fact Sheet.
    - **Grammatical person:** Summary and bullets are implied first person (no `I`/`my`/`me`, no third person).
    - **Links & visual check:** Confirm LinkedIn/GitHub/portfolio URLs are complete and clickable, file size is well under 2.5 MB, and (when an image renderer like `pdftoppm` is available) inspect the rendered PNG pages for clean margins, alignment, and page balance.
